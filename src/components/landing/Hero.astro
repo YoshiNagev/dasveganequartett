@@ -1,4 +1,6 @@
 ---
+import { getSalesOffer } from "../../data/preorderConfig";
+const offer = getSalesOffer();
 const floatingCards = [
   {
     src: "/images/cards/card-37.png",
@@ -30,8 +32,8 @@ const floatingCards = [
     </p>
 
     <div class="hero-actions">
-      <a href="/preorder" class="btn btn-primary btn-md">
-        Jetzt vorbestellen
+      <a href="/shop" class="btn btn-primary btn-md">
+        {offer.isPreorder ? "Jetzt vorbestellen" : "Zum Shop"}
       </a>
 
       <a href="/cards" class="btn btn-secondary btn-md">

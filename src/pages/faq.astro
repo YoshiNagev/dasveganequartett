@@ -1,4 +1,6 @@
 ---
+import { preorderConfig, getSalesOffer } from "../data/preorderConfig";
+const offer = getSalesOffer();
 import "../styles/info-editorial.css";
 import BaseLayout from "../layouts/BaseLayout.astro";
 
@@ -69,12 +71,12 @@ const faqGroups = [
       {
         question: "Ist das Spiel bereits produziert?",
         answer:
-          "Ja. Die erste Auflage ist fertig produziert und bereits eingetroffen. Bis zum 20. November werden Vorbestellungen gesammelt, danach werden die Vorbestellten Spiele verschickt und aus Vorbestellungen werden direkte Bestellungen.",
+          offer.isPreorder ? "Ja. Die erste Auflage ist fertig produziert und bereits eingetroffen. Der Versand der Vorbestellungen beginnt am 20. November 2026." : "Ja. Die erste Auflage ist fertig produziert. Du kannst das Deck im Shop bestellen.",
       },
       {
         question: "Wie viel kostet Das Vegane Quartett?",
         answer:
-          "Während der Vorbestellungsphase kostet ein Deck 12 Euro, danach 14 Euro. Für den Versand innerhalb Deutschlands sind pauschal 3 Euro vorgesehen. Maßgeblich sind die im Shop und im Checkout angezeigten Preise.",
+          `Ein Deck kostet ${offer.unitPrice} Euro${offer.isPreorder ? " im Vorverkauf, ab dem 20. November 2026 14 Euro" : ""}. Der Versand innerhalb Deutschlands kostet pauschal ${preorderConfig.shippingCost} Euro pro Bestellung mit einem bis vier Decks.`,
       },
       {
         question: "Ist das Spiel vegan produziert?",
@@ -84,7 +86,7 @@ const faqGroups = [
       {
         question: "Wann wird meine Bestellung verschickt?",
         answer:
-          "Vorbestellungen werden erst ab dem 20. November geliefert. Danach wird eine Bestellung innerhalb einer Woche bearbeitet.",
+          `${offer.deliveryNote} ${offer.processingNote}`,
       },
       {
         question: "In welche Länder wird geliefert?",

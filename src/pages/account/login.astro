@@ -9,7 +9,7 @@ const returnTo = safeReturnPath(Astro.url.searchParams.get("returnTo"));
 <BaseLayout design="editorial" title="Einloggen" noindex={true}>
   <section class="ea-page" aria-labelledby="auth-title">
     <div class="ea-copy"><p class="ed-kicker">Das Vegane Quartett · Dein Konto</p><h1 id="auth-title">Willkommen<br />zurück.</h1><p class="ea-lead">Deine Argumente, deine Gespräche, dein Quartett. Logge dich ein und mach dort weiter, wo du aufgehört hast.</p>
-      {returnTo === "/preorder" && <p class="ea-return">Nach dem Einloggen geht es zurück zu deiner Vorbestellung.</p>}
+      {["/preorder", "/shop"].includes(returnTo) && <p class="ea-return">Nach dem Einloggen geht es zurück zu deiner Bestellung.</p>}
       <aside class="ea-note"><h2>Deine digitalen Zugänge</h2><p>Nach dem Kauf findest du deine freigeschalteten Inhalte in deinem Konto. Dort kannst du auch Zugänge verwalten und verschenken.</p></aside>
       <a class="ea-explore" href="/cards">Erst einmal die Karten entdecken <span aria-hidden="true">↗</span></a>
     </div>

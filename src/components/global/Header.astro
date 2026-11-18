@@ -1,4 +1,6 @@
 ---
+import { getSalesOffer } from "../../data/preorderConfig";
+const offer = getSalesOffer();
 import Button from "./Button.astro";
 import AuthNav from "../account/AuthNav";
 import NotificationBadge from "../account/NotificationBadge";
@@ -24,14 +26,14 @@ const { editorial = false } = Astro.props;
       <NotificationBadge client:load />
       <AuthNav client:load />
 
-      <Button href="/preorder">
-        Vorbestellen
+      <Button href="/shop">
+        {offer.navigationLabel}
       </Button>
     </nav>
 
     <div class="header-display-controls">
       <ThemePicker />
-      <MobileMenu client:load />
+      <MobileMenu shopLabel={offer.navigationLabel} client:load />
     </div>
   </div>
 </header>

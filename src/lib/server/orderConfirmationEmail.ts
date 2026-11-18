@@ -1,5 +1,5 @@
 import { Resend } from "resend";
-import { preorderConfig } from "../../data/preorderConfig";
+import { preorderConfig, getSalesOffer } from "../../data/preorderConfig";
 
 const apiKey = import.meta.env.RESEND_API_KEY;
 const fromAddress =
@@ -25,6 +25,9 @@ type Address = {
 };
 
 export type ConfirmationOrder = {
+  is_preorder?: boolean;
+  delivery_note?: string;
+  processing_note?: string;
   id: string;
   order_number: string;
   quantity: number;
@@ -70,10 +73,21 @@ function lines(order: ConfirmationOrder) {
   ].filter((value): value is string => Boolean(value?.trim()));
 }
 
+function orderWording(order: ConfirmationOrder) {
+  const isPreorder = order.is_preorder ?? order.unit_price_cents === preorderConfig.presalePrice * 100;
+  const offer = getSalesOffer(new Date(Date.parse(preorderConfig.shopStartsAt) - (isPreorder ? 1 : 0)));
+  return {
+    name: isPreorder ? "Vorbestellung" : "Bestellung",
+    delivery: order.delivery_note || offer.deliveryNote,
+    processing: order.processing_note || offer.processingNote,
+  };
+}
+
 function textVersion(order: ConfirmationOrder) {
+  const wording = orderWording(order);
   return `Hallo${order.shipping_name ? ` ${order.shipping_name}` : ""},
 
-vielen Dank für deine Vorbestellung!
+vielen Dank für deine ${wording.name}!
 
 Bestellnummer: ${order.order_number}
 
@@ -83,7 +97,8 @@ ${order.quantity} × Das Vegane Quartett: ${euro(
 Versand: ${euro(order.shipping_cost_cents)}
 Gesamt: ${euro(order.total_cents)}
 
-Versandstart: ${preorderConfig.estimatedShippingDate}
+${wording.delivery}
+${wording.processing}
 
 Dein digitaler Zugang:
 Der erste Deck-Zugang wurde automatisch für dein beim Kauf verwendetes Profil aktiviert. Weitere Deck-Zugänge kannst du als Geschenk weitergeben:
@@ -92,7 +107,7 @@ https://dasveganequartett.de/account/access
 Lieferadresse:
 ${lines(order).join("\n")}
 
-Sobald deine Bestellung versendet wurde, erhältst du eine weitere Nachricht.
+Ich packe und verschicke dein Quartett persönlich.
 
 Bei Fragen antworte einfach auf diese E-Mail.
 
@@ -102,13 +117,14 @@ https://dasveganequartett.de`;
 
 function htmlVersion(order: ConfirmationOrder) {
   const address = lines(order).map(esc).join("<br>");
+  const wording = orderWording(order);
 
   return `<!doctype html>
 <html lang="de">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Deine Vorbestellung</title>
+  <title>Deine ${wording.name}</title>
   <style>
     @media screen and (max-width: 480px) {
       .email-content { padding:24px 18px !important; }
@@ -124,9 +140,9 @@ function htmlVersion(order: ConfirmationOrder) {
           <tr>
             <td class="email-content" style="padding:32px;color:#302c21;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6;">
               <a href="https://dasveganequartett.de" style="display:inline-block;margin-bottom:24px;"><img src="https://dasveganequartett.de/images/brand/dvq-logo-email.png" width="224" height="126" alt="Das Vegane Quartett" style="display:block;border:0;max-width:100%;height:auto;"></a>
-              <div style="color:#2d4932;font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-family:Arial,Helvetica,sans-serif;line-height:1.6;">Vorbestellung bestätigt</div>
+              <div style="color:#2d4932;font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-family:Arial,Helvetica,sans-serif;line-height:1.6;">${wording.name} bestätigt</div>
               <h1 class="email-title" style="margin:14px 0 0;font-size:36px;line-height:1.25;color:#302c21;font-family:Georgia,Times,serif;">Vielen Dank${order.shipping_name ? ` ${esc(order.shipping_name)}` : ""}!</h1>
-              <p style="color:#645d51;font-size:17px;line-height:1.65;font-family:Arial,Helvetica,sans-serif;">Deine Zahlung wurde bestätigt und deine Vorbestellung ist eingegangen.</p>
+              <p style="color:#645d51;font-size:17px;line-height:1.65;font-family:Arial,Helvetica,sans-serif;">Deine Zahlung wurde bestätigt und deine ${wording.name} ist eingegangen.</p>
 
               <div style="margin-top:22px;padding:18px 20px;background:#f5efe3;border-radius:4px;color:#302c21;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6;">
                 <div style="color:#76684f;font-size:13px;font-family:Arial,Helvetica,sans-serif;line-height:1.6;">Bestellnummer</div>
@@ -149,8 +165,9 @@ function htmlVersion(order: ConfirmationOrder) {
               </table>
 
               <div style="padding:18px 20px;border:1px solid #d4c7b2;border-radius:4px;background:#ece4d5;color:#302c21;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6;">
-                <div style="color:#76684f;font-size:12px;font-weight:800;text-transform:uppercase;font-family:Arial,Helvetica,sans-serif;line-height:1.6;">Versandstart</div>
-                <div style="margin-top:6px;color:#2d4932;font-size:19px;font-weight:900;font-family:Arial,Helvetica,sans-serif;line-height:1.6;">${esc(preorderConfig.estimatedShippingDate)}</div>
+                <div style="color:#76684f;font-size:12px;font-weight:800;text-transform:uppercase;font-family:Arial,Helvetica,sans-serif;line-height:1.6;">Lieferung</div>
+                <div style="margin-top:6px;color:#2d4932;font-size:19px;font-weight:900;font-family:Arial,Helvetica,sans-serif;line-height:1.6;">${esc(wording.delivery)}</div>
+                <p style="margin:8px 0 0;font-size:16px;line-height:1.6;">${esc(wording.processing)}</p>
               </div>
 
               <div style="margin-top:18px;padding:18px 20px;border:1px solid #d4c7b2;border-radius:4px;background:#ece4d5;color:#302c21;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6;">
@@ -162,7 +179,7 @@ function htmlVersion(order: ConfirmationOrder) {
               <h2 style="margin:26px 0 10px;font-size:24px;color:#302c21;font-family:Georgia,Times,serif;line-height:1.6;">Lieferadresse</h2>
               <p style="margin:0;color:#645d51;line-height:1.65;font-family:Arial,Helvetica,sans-serif;font-size:16px;">${address || "Keine Lieferadresse gespeichert."}</p>
 
-              <p style="margin:26px 0 0;color:#645d51;line-height:1.65;font-family:Arial,Helvetica,sans-serif;font-size:16px;">Sobald deine Bestellung versendet wurde, erhältst du eine weitere Nachricht. Bei Fragen kannst du einfach auf diese E-Mail antworten.</p>
+              <p style="margin:26px 0 0;color:#645d51;line-height:1.65;font-family:Arial,Helvetica,sans-serif;font-size:16px;">Ich packe und verschicke dein Quartett persönlich. Bei Fragen kannst du einfach auf diese E-Mail antworten.</p>
 
               <a href="https://dasveganequartett.de/cards" style="display:inline-block;margin-top:26px;padding:13px 18px;border-radius:4px;background:#2d4932;color:#fffaf0;font-weight:900;text-decoration:none;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6;">Alle Argumente öffnen</a>
             </td>
@@ -189,7 +206,7 @@ export async function sendOrderConfirmationEmail(
       from: fromAddress,
       to: [order.customer_email],
       replyTo,
-      subject: `Deine Vorbestellung ${order.order_number}`,
+      subject: `Deine ${orderWording(order).name} ${order.order_number}`,
       html: htmlVersion(order),
       text: textVersion(order),
       tags: [

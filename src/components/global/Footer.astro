@@ -1,4 +1,6 @@
 ---
+import { getSalesOffer } from "../../data/preorderConfig";
+const offer = getSalesOffer();
 import LiberationLogo from "./LiberationLogo.astro";
 import BrandLogo from "./BrandLogo.astro";
 const { editorial = false } = Astro.props;
@@ -63,7 +65,7 @@ const currentYear = new Date().getFullYear();
           <h2 id="footer-community-heading">Community</h2>
           <a href="/forum">Forum</a>
           <a href="/account/profile">Profil</a>
-          <a href="/preorder">Vorbestellen</a>
+          <a href="/shop">{offer.navigationLabel}</a>
         </nav>
 
         <nav class="footer-nav" aria-labelledby="footer-legal-heading">

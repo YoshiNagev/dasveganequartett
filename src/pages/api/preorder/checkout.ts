@@ -32,7 +32,7 @@ export const POST: APIRoute = async ({ request }) => {
 
   if (!checkoutEnabled) {
     return json(
-      { error: "Die Vorbestellung ist derzeit noch nicht geöffnet." },
+      { error: "Bestellungen sind derzeit nicht möglich." },
       403
     );
   }
@@ -53,6 +53,13 @@ export const POST: APIRoute = async ({ request }) => {
         : undefined;
 
     const quote = createServerPreorderQuote(quantity);
+    const displayedTotal = (body as { expectedTotalCents?: unknown }).expectedTotalCents;
+    if (displayedTotal !== undefined && displayedTotal !== quote.totalCents) {
+      return json({
+        error: "Der Preis hat sich inzwischen geändert. Bitte prüfe den aktualisierten Gesamtbetrag und starte den Checkout erneut.",
+        quote,
+      }, 409);
+    }
     const siteUrl = getSiteUrl(request);
 
     const session = await stripe.checkout.sessions.create({
@@ -77,7 +84,7 @@ export const POST: APIRoute = async ({ request }) => {
             product_data: {
               name: "Das Vegane Quartett",
               description:
-                `Presale · Versandstart ${quote.estimatedShippingDate}`,
+                quote.deliveryNote,
             },
           },
         },
@@ -94,7 +101,14 @@ export const POST: APIRoute = async ({ request }) => {
           },
         },
       ],
+      custom_text: {
+        submit: { message: `${quote.deliveryNote} ${quote.processingNote}` },
+      },
       metadata: {
+        priced_at: quote.pricedAt,
+        sales_phase: quote.isPreorder ? "preorder" : "shop",
+        delivery_note: quote.deliveryNote,
+        processing_note: quote.processingNote,
         product: "das-vegane-quartett",
         user_id: user.id,
         quantity: String(quote.quantity),
@@ -127,7 +141,7 @@ export const POST: APIRoute = async ({ request }) => {
     return json(
       {
         error:
-          "Der Stripe-Checkout konnte nicht gestartet werden. Prüfe den Testschlüssel und versuche es erneut.",
+          "Der Stripe-Checkout konnte nicht gestartet werden. Bitte versuche es erneut oder kontaktiere uns.",
       },
       500
     );

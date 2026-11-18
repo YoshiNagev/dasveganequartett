@@ -3,7 +3,11 @@ export const preorderConfig = {
   regularPrice: 14,
   shippingCost: 3,
   allowedQuantities: [1, 2, 3, 4],
+  // Midnight in Germany (CET), independent of the server's timezone.
+  shopStartsAt: "2026-11-20T00:00:00+01:00",
   estimatedShippingDate: "20. November 2026",
+  processingWorkdays: 6,
+  deliveryWorkdays: 9,
   preorderOpen: true,
   contactEmail: "kontakt@dasveganequartett.de",
 } as const;
@@ -11,8 +15,28 @@ export const preorderConfig = {
 export type AllowedPreorderQuantity =
   (typeof preorderConfig.allowedQuantities)[number];
 
-export function calculatePreorderTotal(quantity: AllowedPreorderQuantity) {
-  const subtotal = quantity * preorderConfig.presalePrice;
+export function getSalesOffer(now: Date = new Date()) {
+  const isPreorder = now.getTime() < Date.parse(preorderConfig.shopStartsAt);
+  const unitPrice = isPreorder ? preorderConfig.presalePrice : preorderConfig.regularPrice;
+  const deliveryNote = isPreorder
+    ? `Vorbestellung. Versand ab ${preorderConfig.estimatedShippingDate}.`
+    : `Lieferung innerhalb Deutschlands innerhalb von ${preorderConfig.deliveryWorkdays} Arbeitstagen nach Zahlungseingang.`;
+  const processingNote = `Ich verschicke in der Regel freitags oder montags. Die Bearbeitung bis zur Übergabe an DHL dauert bis zu ${preorderConfig.processingWorkdays} Arbeitstage. Arbeitstage sind Montag bis Freitag, ausgenommen Feiertage.`;
+
+  return {
+    isPreorder,
+    unitPrice,
+    navigationLabel: isPreorder ? "Vorbestellen" : "Shop",
+    deliveryNote,
+    processingNote,
+  };
+}
+
+export function calculatePreorderTotal(
+  quantity: AllowedPreorderQuantity,
+  now: Date = new Date()
+) {
+  const subtotal = quantity * getSalesOffer(now).unitPrice;
   const shipping = preorderConfig.shippingCost;
   return { subtotal, shipping, total: subtotal + shipping };
 }

@@ -120,7 +120,14 @@ async function saveCheckoutSession(
 
   const quantity = parseIntegerMetadata(metadata.quantity, "quantity");
   const userId = parseUserId(metadata.user_id);
-  const expectedQuote = createServerPreorderQuote(quantity);
+  // Legacy sessions have no priced_at. Their Stripe creation date determines the price.
+  const pricedAt = metadata.priced_at
+    ? new Date(metadata.priced_at)
+    : new Date(session.created * 1000);
+  if (!Number.isFinite(pricedAt.getTime())) {
+    throw new Error("Ungültiger Preiszeitpunkt in der Checkout-Session.");
+  }
+  const expectedQuote = createServerPreorderQuote(quantity, pricedAt);
 
   const metadataUnitPrice = parseIntegerMetadata(
     metadata.unit_price_cents,
@@ -207,7 +214,12 @@ async function saveCheckoutSession(
     );
   }
 
-  return order as StoredOrder;
+  return {
+    ...order,
+    is_preorder: expectedQuote.isPreorder,
+    delivery_note: metadata.delivery_note || expectedQuote.deliveryNote,
+    processing_note: metadata.processing_note || expectedQuote.processingNote,
+  } as StoredOrder;
 }
 
 async function sendConfirmationIfNeeded(

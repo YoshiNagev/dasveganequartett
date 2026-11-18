@@ -258,7 +258,7 @@ export default function AccessManager() {
               : "Bestelle ein Deck oder löse einen Markt- beziehungsweise Geschenkcode ein."}
           </p>
         </div>
-        {status.hasFullAccess ? <a href="/cards">Alle Argumente öffnen</a> : <div className="access-panel-actions"><a className="primary" href="/freischalten">Code einlösen</a><a href="/preorder">Deck bestellen</a></div>}
+        {status.hasFullAccess ? <a href="/cards">Alle Argumente öffnen</a> : <div className="access-panel-actions"><a className="primary" href="/freischalten">Code einlösen</a><a href="/shop">Deck bestellen</a></div>}
       </section>
 
       {gift && (

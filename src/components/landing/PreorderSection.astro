@@ -1,15 +1,16 @@
 ---
 import { product } from "../../data/product";
-import { preorderConfig } from "../../data/preorderConfig";
+import { preorderConfig, getSalesOffer } from "../../data/preorderConfig";
 import Button from "../global/Button.astro";
+const offer = getSalesOffer();
 ---
 
 <section class="preorder-section">
   <div>
-    <p class="eyebrow">Presale</p>
+    <p class="eyebrow">{offer.isPreorder ? "Vorverkauf" : "Shop"}</p>
     <h2>{product.name}</h2>
 
-    <p>{product.description}</p>
+    <p>54 Argumentkarten zum Spielen, Hinterfragen und Diskutieren.</p>
 
     <ul class="product-list">
       {product.contents.map((item) => (
@@ -19,13 +20,12 @@ import Button from "../global/Button.astro";
   </div>
 
   <div class="price-card">
-    <span class="price">{preorderConfig.presalePrice} €</span>
-    <p>Presale-Preis pro Deck · später {preorderConfig.regularPrice} €</p>
+    <span class="price">{offer.unitPrice} €</span>
+    <p>{offer.isPreorder ? `Vorverkaufspreis pro Deck · später ${preorderConfig.regularPrice} €` : "Preis pro Deck"}</p>
     <p>
-      Pauschal {preorderConfig.shippingCost} € Versand · voraussichtlicher
-      Versand im {preorderConfig.estimatedShippingDate}
+      Pauschal {preorderConfig.shippingCost} € Versand · {offer.deliveryNote}
     </p>
 
-    <Button href="/preorder">Vorbestellung ansehen</Button>
+    <Button href="/shop">{offer.isPreorder ? "Vorbestellung ansehen" : "Zum Shop"}</Button>
   </div>
 </section>

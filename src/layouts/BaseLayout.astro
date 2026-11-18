@@ -27,6 +27,8 @@ const {
   design = "classic",
 } = Astro.props;
 
+Astro.response.headers.set("Cache-Control", "no-store");
+
 const pageTitle =
   title === product.siteName || title.includes(product.siteName)
     ? title

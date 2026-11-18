@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { supabase } from "../../lib/supabaseClient";
 
-export default function MobileMenu() {
+export default function MobileMenu({ shopLabel = "Shop" }: { shopLabel?: string }) {
   const [open, setOpen] = useState(false);
   const [isLoggedIn, setIsLoggedIn] = useState<boolean | null>(null);
 
@@ -94,10 +94,10 @@ export default function MobileMenu() {
 
           <a
             className="mobile-menu-primary"
-            href="/preorder"
+            href="/shop"
             onClick={closeMenu}
           >
-            Vorbestellen
+            {shopLabel}
           </a>
         </nav>
       )}

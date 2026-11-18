@@ -23,7 +23,7 @@ export default function AccessGateActions({ returnTo }: Props) {
   if (loggedIn) {
     return (
       <div className="access-gate-actions">
-        <a className="access-primary" href="/preorder">Deck vorbestellen</a>
+        <a className="access-primary" href="/shop">Deck bestellen</a>
         <a href="/account/access">Meine Zugänge prüfen</a>
       </div>
     );

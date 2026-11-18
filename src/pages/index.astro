@@ -1,8 +1,9 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import EditorialCardFan from "../components/landing/EditorialCardFan.astro";
-import { preorderConfig } from "../data/preorderConfig";
-const price = new Intl.NumberFormat("de-DE", { style: "currency", currency: "EUR", maximumFractionDigits: 0 }).format(preorderConfig.presalePrice);
+import { preorderConfig, getSalesOffer } from "../data/preorderConfig";
+const offer = getSalesOffer();
+const price = new Intl.NumberFormat("de-DE", { style: "currency", currency: "EUR", maximumFractionDigits: 0 }).format(offer.unitPrice);
 const modes = [
   { title: "Trumpfen / Quartett", text: "Werte vergleichen, Karten gewinnen. Die sechs Bewertungen bringen bekannte Einwände spielerisch auf den Tisch.", number: "01" },
   { title: "Bootcamp", text: "Argumente prüfen und Antworten üben. Nutzt die Karten, um euer Wissen gemeinsam zu testen und zu erweitern.", number: "02" },
@@ -18,15 +19,15 @@ const modes = [
       <h1 id="hero-title">Diese Diskussion<br />kennst du schon.</h1>
       <p class="ed-lead">54 typische Einwände gegen Veganismus.<br class="ed-desktop-break" /> Ein Kartenspiel zum Hinterfragen, Kontern und Diskutieren.</p>
       <div class="ed-actions">
-        <a class="ed-button" href={preorderConfig.preorderOpen ? "/preorder" : `mailto:${preorderConfig.contactEmail}`}>
-          {preorderConfig.preorderOpen ? "Jetzt vorbestellen" : "Verfügbarkeit anfragen"} <span aria-hidden="true">↗</span>
+        <a class="ed-button" href={preorderConfig.preorderOpen ? "/shop" : `mailto:${preorderConfig.contactEmail}`}>
+          {preorderConfig.preorderOpen ? (offer.isPreorder ? "Jetzt vorbestellen" : "Zum Shop") : "Verfügbarkeit anfragen"} <span aria-hidden="true">↗</span>
         </a>
         <a class="ed-text-link" href="#karten-preview" data-draw-card>
          <span class="ed-link-label">Eine Karte ziehen</span>
          <span aria-hidden="true">→</span>
         </a>
       </div>
-      {preorderConfig.preorderOpen && <p class="ed-small">{price} im Vorverkauf · zzgl. {preorderConfig.shippingCost} € Versand</p>}
+      {preorderConfig.preorderOpen && <p class="ed-small">{price} {offer.isPreorder ? "im Vorverkauf" : "pro Deck"} · zzgl. {preorderConfig.shippingCost} € Versand</p>}
     </div>
     <EditorialCardFan />
   </section>
@@ -71,11 +72,11 @@ const modes = [
     <div><p class="ed-kicker">Dein nächster Spieleabend</p><h2 id="buy-title">Ein Deck.<br />Viele Perspektiven.</h2></div>
     <div class="ed-buy-copy">
       <p>54 Argumentkarten, drei Spielmodi und digitaler Zugang zu allen Argumentseiten. Zum Selberspielen oder Verschenken.</p>
-      <p class="ed-small">{preorderConfig.preorderOpen ? `Versand ab ${preorderConfig.estimatedShippingDate}` : "Aktuelle Verfügbarkeit auf Anfrage"} · Lieferung innerhalb Deutschlands</p>
+      <p class="ed-small">{preorderConfig.preorderOpen ? offer.deliveryNote : "Aktuelle Verfügbarkeit auf Anfrage"}</p>
     </div>
     <div class="ed-buy-action">
-      {preorderConfig.preorderOpen && <><span class="ed-price">{price}</span><span class="ed-small">pro Deck · später {preorderConfig.regularPrice} €<br />zzgl. {preorderConfig.shippingCost} € Versand pro Bestellung</span></>}
-      <a class="ed-button" href={preorderConfig.preorderOpen ? "/preorder" : `mailto:${preorderConfig.contactEmail}`}>{preorderConfig.preorderOpen ? "Zum Vorverkauf" : "Kontakt aufnehmen"} <span aria-hidden="true">↗</span></a>
+      {preorderConfig.preorderOpen && <><span class="ed-price">{price}</span><span class="ed-small">pro Deck {offer.isPreorder && <>· später {preorderConfig.regularPrice} €</>}<br />zzgl. {preorderConfig.shippingCost} € Versand pro Bestellung</span></>}
+      <a class="ed-button" href={preorderConfig.preorderOpen ? "/shop" : `mailto:${preorderConfig.contactEmail}`}>{preorderConfig.preorderOpen ? (offer.isPreorder ? "Zum Vorverkauf" : "Zum Shop") : "Kontakt aufnehmen"} <span aria-hidden="true">↗</span></a>
     </div>
   </section>
 

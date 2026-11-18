@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import {
   preorderConfig,
+  type getSalesOffer,
   type AllowedPreorderQuantity,
 } from "../../data/preorderConfig";
 import { supabase } from "../../lib/supabaseClient";
@@ -13,6 +14,10 @@ type Quote = {
   totalCents: number;
   currency: "eur";
   estimatedShippingDate: string;
+  isPreorder: boolean;
+  deliveryNote: string;
+  processingNote: string;
+  pricedAt: string;
 };
 
 type ConnectedAccount = {
@@ -29,7 +34,8 @@ function formatCents(value: number) {
   }).format(value / 100);
 }
 
-export default function PreorderConfigurator() {
+export default function PreorderConfigurator({ initialOffer }: { initialOffer: ReturnType<typeof getSalesOffer> }) {
+  const [quoteVersion, setQuoteVersion] = useState(0);
   const [quantity, setQuantity] = useState<AllowedPreorderQuantity>(1);
   const [quote, setQuote] = useState<Quote | null>(null);
   const [loadingQuote, setLoadingQuote] = useState(true);
@@ -39,6 +45,24 @@ export default function PreorderConfigurator() {
   const [loadingAccount, setLoadingAccount] = useState(true);
 
   const checkoutEnabled = preorderConfig.preorderOpen;
+  const isPreorder = quote?.isPreorder ?? initialOffer.isPreorder;
+  const unitPriceCents = quote?.unitPriceCents ?? initialOffer.unitPrice * 100;
+
+  useEffect(() => {
+    const refreshQuote = () => setQuoteVersion(value => value + 1);
+    window.addEventListener("focus", refreshQuote);
+    return () => window.removeEventListener("focus", refreshQuote);
+  }, []);
+
+  useEffect(() => {
+    if (!quote?.isPreorder) return;
+    const remaining = Date.parse(preorderConfig.shopStartsAt) - Date.parse(quote.pricedAt);
+    const timer = window.setTimeout(
+      () => setQuoteVersion(value => value + 1),
+      Math.min(Math.max(remaining + 100, 100), 2_147_483_647)
+    );
+    return () => window.clearTimeout(timer);
+  }, [quote]);
 
   useEffect(() => {
     let active = true;
@@ -130,7 +154,7 @@ export default function PreorderConfigurator() {
 
     loadQuote();
     return () => controller.abort();
-  }, [quantity]);
+  }, [quantity, quoteVersion]);
 
   async function startCheckout() {
     if (!quote || quote.quantity !== quantity || loadingQuote || !account || startingCheckout || !checkoutEnabled) return;
@@ -145,13 +169,18 @@ export default function PreorderConfigurator() {
           "Content-Type": "application/json",
           Authorization: `Bearer ${account.accessToken}`,
         },
-        body: JSON.stringify({ quantity }),
+        body: JSON.stringify({ quantity, expectedTotalCents: quote.totalCents }),
       });
 
       const result = (await response.json()) as {
         checkoutUrl?: string;
+        quote?: Quote;
         error?: string;
       };
+
+      if (response.status === 409 && result.quote) {
+        setQuote(result.quote);
+      }
 
       if (!response.ok || !result.checkoutUrl) {
         throw new Error(
@@ -172,23 +201,23 @@ export default function PreorderConfigurator() {
 
   return (
     <div className="preorder-configurator">
-      <div className="presale-badge">{checkoutEnabled ? "Dein Quartett vorbestellen" : "Vorverkauf aktuell geschlossen"}</div>
+      <div className="presale-badge">{checkoutEnabled ? (isPreorder ? "Dein Quartett vorbestellen" : "Dein Quartett bestellen") : "Bestellungen aktuell geschlossen"}</div>
 
       <div className="price-row">
         <div>
-          <span className="price-label">Presale-Preis pro Deck</span>
+          <span className="price-label">{isPreorder ? "Vorverkaufspreis pro Deck" : "Preis pro Deck"}</span>
           <strong className="current-price">
-            {quote ? formatCents(quote.unitPriceCents) : formatCents(preorderConfig.presalePrice * 100)}
+            {formatCents(unitPriceCents)}
           </strong>
         </div>
 
-        <div className="regular-price-box">
+        {isPreorder && <div className="regular-price-box">
           <span>Später</span>
           <strong>
             {preorderConfig.regularPrice.toFixed(2).replace(".", ",")} €
           </strong>
           <small>pro Deck</small>
-        </div>
+        </div>}
       </div>
 
       <fieldset className="quantity-field">
@@ -198,7 +227,7 @@ export default function PreorderConfigurator() {
           {preorderConfig.allowedQuantities.map((amount) => {
             const isSelected = quantity === amount;
             const previewTotal =
-              amount * preorderConfig.presalePrice + preorderConfig.shippingCost;
+              amount * unitPriceCents / 100 + preorderConfig.shippingCost;
 
             return (
               <label key={amount} className={isSelected ? "quantity-option is-selected" : "quantity-option"}>
@@ -242,7 +271,7 @@ export default function PreorderConfigurator() {
           <div>
             <strong>{account.nickname}</strong>
             <small>{account.email}</small>
-            <a href="/account/login?returnTo=%2Fpreorder">Anderes Profil verwenden</a>
+            <a href="/account/login?returnTo=%2Fshop">Anderes Profil verwenden</a>
           </div>
         ) : (
           <div>
@@ -251,8 +280,8 @@ export default function PreorderConfigurator() {
               Dein Kauf schaltet alle 54 Argumente und den Käuferbereich frei.
             </small>
             <div className="checkout-account-actions">
-              <a href="/account/login?returnTo=%2Fpreorder">Einloggen</a>
-              <a href="/account/register?returnTo=%2Fpreorder">Profil erstellen</a>
+              <a href="/account/login?returnTo=%2Fshop">Einloggen</a>
+              <a href="/account/register?returnTo=%2Fshop">Profil erstellen</a>
             </div>
           </div>
         )}
@@ -302,6 +331,11 @@ export default function PreorderConfigurator() {
         </strong> pro Bestellung, unabhängig von der Stückzahl.
       </p>
 
+      <p className="shipping-note">
+        <strong>{quote?.deliveryNote ?? initialOffer.deliveryNote}</strong>{" "}
+        {quote?.processingNote ?? initialOffer.processingNote}
+      </p>
+
       <button
         className="checkout-button"
         type="button"
@@ -311,8 +345,8 @@ export default function PreorderConfigurator() {
         {startingCheckout
           ? "Stripe wird geöffnet …"
           : preorderConfig.preorderOpen
-            ? account ? "Jetzt vorbestellen" : "Zum Bezahlen einloggen"
-            : "Vorbestellung öffnet bald"}
+            ? account ? "Zur Kasse" : "Zum Bezahlen einloggen"
+            : "Bestellungen aktuell geschlossen"}
       </button>
 
       <p className="checkout-hint">

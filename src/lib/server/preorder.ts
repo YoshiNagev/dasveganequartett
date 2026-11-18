@@ -1,5 +1,6 @@
 import {
   preorderConfig,
+  getSalesOffer,
   type AllowedPreorderQuantity,
 } from "../../data/preorderConfig";
 
@@ -21,6 +22,10 @@ export type ServerPreorderQuote = {
   totalCents: number;
   currency: "eur";
   estimatedShippingDate: string;
+  isPreorder: boolean;
+  deliveryNote: string;
+  processingNote: string;
+  pricedAt: string;
 };
 
 export function parsePreorderQuantity(
@@ -42,13 +47,13 @@ export function parsePreorderQuantity(
 }
 
 export function createServerPreorderQuote(
-  input: unknown
+  input: unknown,
+  now: Date = new Date()
 ): ServerPreorderQuote {
   const quantity = parsePreorderQuantity(input);
 
-  const unitPriceCents = Math.round(
-    preorderConfig.presalePrice * 100
-  );
+  const offer = getSalesOffer(now);
+  const unitPriceCents = Math.round(offer.unitPrice * 100);
   const shippingCostCents = Math.round(
     preorderConfig.shippingCost * 100
   );
@@ -57,6 +62,10 @@ export function createServerPreorderQuote(
 
   return {
     quantity,
+    isPreorder: offer.isPreorder,
+    deliveryNote: offer.deliveryNote,
+    processingNote: offer.processingNote,
+    pricedAt: now.toISOString(),
     unitPriceCents,
     subtotalCents,
     shippingCostCents,
