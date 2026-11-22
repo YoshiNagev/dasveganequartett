@@ -1,6 +1,6 @@
 ---
 interface Props {
-  current: "orders" | "reports" | "access" | "withdrawals";
+  current: "orders" | "reports" | "withdrawals";
 }
 
 const { current } = Astro.props;
@@ -9,7 +9,6 @@ const tabs = [
   { id: "withdrawals", href: "/admin/withdrawals", label: "Widerrufe" },
   { id: "orders", href: "/admin/orders", label: "Bestellungen" },
   { id: "reports", href: "/admin/reports", label: "Meldungen" },
-  { id: "access", href: "/admin/access", label: "Zugangscodes" },
 ] as const;
 ---
 

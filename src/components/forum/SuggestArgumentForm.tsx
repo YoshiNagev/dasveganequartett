@@ -72,7 +72,7 @@ export default function SuggestArgumentForm() {
           Melde dich an, um ein neues Argument vorzuschlagen.
         </p>
 
-        <a className="create-thread-link" href="/account/login">
+        <a className="create-thread-link" href={`/account/login?returnTo=${encodeURIComponent(window.location.pathname)}`}>
           Einloggen
         </a>
       </div>

@@ -24,7 +24,6 @@ type ConnectedAccount = {
   email: string;
   nickname: string;
   accessToken: string;
-  hasFullAccess: boolean;
 };
 
 function formatCents(value: number) {
@@ -80,14 +79,11 @@ export default function PreorderConfigurator({ initialOffer }: { initialOffer: R
         return;
       }
 
-      const [{ data: profile }, { data: hasFullAccess }] = await Promise.all([
-        supabase
+      const { data: profile } = await supabase
           .from("profiles")
           .select("nickname")
           .eq("id", session.user.id)
-          .maybeSingle(),
-        supabase.rpc("has_dvq_access"),
-      ]);
+          .maybeSingle();
 
       if (!active) return;
 
@@ -95,7 +91,6 @@ export default function PreorderConfigurator({ initialOffer }: { initialOffer: R
         email: session.user.email ?? "Angemeldetes Profil",
         nickname: profile?.nickname ?? "Profil",
         accessToken: session.access_token,
-        hasFullAccess: hasFullAccess === true,
       });
       setLoadingAccount(false);
     }
@@ -264,7 +259,7 @@ export default function PreorderConfigurator({ initialOffer }: { initialOffer: R
       </div>
 
       <section className="checkout-account" aria-live="polite">
-        <span>Digitaler Zugang für</span>
+        <span>Bestellkonto</span>
         {loadingAccount ? (
           <p>Profil wird geprüft …</p>
         ) : account ? (
@@ -277,7 +272,7 @@ export default function PreorderConfigurator({ initialOffer }: { initialOffer: R
           <div>
             <strong>Bitte zuerst einloggen</strong>
             <small>
-              Dein Kauf schaltet alle 54 Argumente und den Käuferbereich frei.
+              Melde dich für die Bestellung mit deinem Konto an.
             </small>
             <div className="checkout-account-actions">
               <a href="/account/login?returnTo=%2Fshop">Einloggen</a>
@@ -287,39 +282,6 @@ export default function PreorderConfigurator({ initialOffer }: { initialOffer: R
         )}
       </section>
 
-      <details className="digital-access-info"><summary>Digitaler Zugang &amp; Verschenken</summary>
-        <strong>
-          {account?.hasFullAccess
-            ? "Du hast bereits einen eigenen Zugang"
-            : "Der erste digitale Zugang gehört zunächst dir"}
-        </strong>
-        {account?.hasFullAccess ? (
-          <p>
-            Der erste Zugang aus dieser neuen Bestellung wird zusätzlich für
-            dein Profil aktiviert. Du kannst ihn danach unter <a href="/account/access">Zugänge</a>
-            {" "}verschenken; dein bisheriger Zugang bleibt dabei aktiv.
-          </p>
-        ) : (
-          <p>
-            Nach erfolgreicher Zahlung wird der erste Zugang automatisch für
-            das oben angezeigte Profil aktiviert. Kaufst du das Deck als
-            Geschenk, kannst du auch diesen eigenen Zugang anschließend unter{" "}
-            <a href="/account/access">Zugänge</a> per Geschenklink weitergeben.
-            Bis du den Geschenklink erzeugst, hast du selbst den vollständigen
-            Zugriff. Beim Erzeugen wird der Zugang von deinem Profil gelöst;
-            beim Einlösen wechselt er zur beschenkten Person.
-          </p>
-        )}
-        {quantity > 1 && (
-          <p>
-            {quantity === 2
-              ? "Für das zweite Deck entsteht ein weiterer freier Zugang."
-              : `Für die übrigen ${quantity - 1} Decks entstehen ${quantity - 1} weitere freie Zugänge.`}{" "}
-            {quantity === 2 ? "Diesen" : "Diese"} kannst du verschenken, ohne
-            deinen eigenen Zugang abzugeben.
-          </p>
-        )}
-      </details>
 
       {errorMessage && (
         <p className="checkout-error" role="alert">{errorMessage}</p>

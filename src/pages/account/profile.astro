@@ -10,11 +10,10 @@ import "../../styles/account-editorial.css";
 <BaseLayout design="editorial" title="Profil" noindex={true}>
   <div class="em-account">
     <header class="em-heading"><p class="ed-kicker">Dein Konto</p><h1>Dein Profil.</h1><p>So zeigst du dich in der Community. Bearbeite deinen Nickname, deine Bio und deinen Avatar.</p></header>
-    <nav class="em-nav" aria-label="Kontobereich"><a href="/account/profile" aria-current="page">Profil</a><a href="/account/access">Meine Zugänge</a><a href="/account/notifications">Benachrichtigungen</a></nav>
+    <nav class="em-nav" aria-label="Kontobereich"><a href="/account/profile" aria-current="page">Profil</a><a href="/account/notifications">Benachrichtigungen</a></nav>
     <div class="em-profile-layout">
       <div><ProfileForm client:load /><noscript><p>Bitte aktiviere JavaScript, um dein Profil zu laden und zu bearbeiten.</p></noscript></div>
       <aside class="em-sidebar">
-        <section class="em-side-note"><p class="ed-kicker">Dein Quartett online</p><h2>Deine Zugänge.</h2><p>Sieh nach, welche Inhalte für dich freigeschaltet sind, oder verschenke einen weiteren Deck-Zugang.</p><a class="ed-button" href="/account/access">Zugänge verwalten <span aria-hidden="true">→</span></a></section>
         <details class="em-disclosure"><summary>Was sehen andere von mir?</summary><p>Dein Nickname, deine Bio und dein ausgewählter Avatar sind öffentlich sichtbar. Das gilt auch für deine Threads und Kommentare.</p><p>Deine E-Mail-Adresse und Anmeldedaten werden im Forum nicht angezeigt.</p></details>
         <AuthCta client:idle variant="profile" />
       </aside>

@@ -3,15 +3,11 @@ import "../../styles/forum-editorial.css";
 import ForumNav from "../../components/forum/ForumNav.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import ThreadSortBrowser from "../../components/forum/ThreadSortBrowser";
-import AccessGate from "../../components/access/AccessGate.astro";
 import { cards } from "../../data/cards";
-import { isPublicCardId } from "../../lib/access";
-import { getAccessState } from "../../lib/server/access";
 import { createSupabaseServerClient } from "../../lib/supabaseServer";
 
 export const prerender = false;
 
-const access = await getAccessState(Astro.cookies, Astro.request);
 const supabase = createSupabaseServerClient(Astro.cookies, Astro.request);
 
 const { data: rawThreads, error } = await supabase
@@ -43,14 +39,9 @@ if (error) {
   console.error(error);
 }
 
-const accessibleThreads = access.hasFullAccess
-  ? rawThreads
-  : rawThreads?.filter(
-      (thread) => Boolean(thread.card_id) && isPublicCardId(thread.card_id)
-    );
 
 const threads =
-  accessibleThreads?.map((thread) => {
+  rawThreads?.map((thread) => {
     const card = thread.card_id
       ? cards.find((item) => item.id === thread.card_id)
       : null;
@@ -93,14 +84,5 @@ const threads =
 
   {error ? <p class="ef-error" role="alert">Die Diskussionen konnten gerade nicht geladen werden. Bitte lade die Seite erneut.</p> : <ThreadSortBrowser client:load threads={threads} />}
 
-  {!access.hasFullAccess && (
-    <AccessGate
-      headingLevel="h2"
-      returnTo="/forum/threads"
-      eyebrow="Weitere Diskussionen"
-      title="Die vollständige Threadübersicht gehört zum Käuferbereich."
-      message="Ohne Freischaltung werden hier ausschließlich Threads zu den sechs öffentlichen Beispielkarten angezeigt."
-    />
-  )}
   </div>
 </BaseLayout>

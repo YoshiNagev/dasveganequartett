@@ -4,14 +4,11 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import ThreadPreview from "../../components/forum/ThreadPreview.astro";
 import MarkdownText from "../../components/forum/MarkdownText";
 import { cards } from "../../data/cards";
-import { isPublicCardId } from "../../lib/access";
-import { getAccessState } from "../../lib/server/access";
 import { createSupabaseServerClient } from "../../lib/supabaseServer";
 
 export const prerender = false;
 
 const supabase = createSupabaseServerClient(Astro.cookies, Astro.request);
-const access = await getAccessState(Astro.cookies, Astro.request);
 
 const nickname = Astro.params.nickname;
 
@@ -67,14 +64,9 @@ const { data: comments, error: commentsError } = await supabase
   .order("created_at", { ascending: false })
   .limit(10);
 
-const accessibleThreads = access.hasFullAccess
-  ? threads
-  : threads?.filter(
-      (thread) => Boolean(thread.card_id) && isPublicCardId(thread.card_id)
-    );
 
 const displayThreads =
-  accessibleThreads?.map((thread) => {
+  threads?.map((thread) => {
     const card = thread.card_id
       ? cards.find((item) => item.id === thread.card_id)
       : null;
@@ -108,7 +100,6 @@ const displayComments = (comments ?? []).flatMap((comment) => {
     ? comment.threads[0]
     : comment.threads;
   if (!thread) return [];
-  if (!access.hasFullAccess && !isPublicCardId(thread.card_id)) return [];
   return [{ ...comment, thread }];
 });
 ---
@@ -137,7 +128,6 @@ const displayComments = (comments ?? []).flatMap((comment) => {
       <a href="#diskussionen">Diskussionen {!threadsError && <span>{displayThreads.length}</span>}</a>
       <a href="#antworten">Neueste Antworten</a>
     </nav>
-    {!access.hasFullAccess && <p class="ep-access-note">Hier siehst du Beiträge zu den sechs frei zugänglichen Karten. Mit einem vollständigen Zugang werden auch Beiträge zu den weiteren Karten und Community-Vorschlägen angezeigt.</p>}
 
     <div class="ep-activity">
       <section id="diskussionen" aria-labelledby="ep-threads-title">
@@ -148,7 +138,7 @@ const displayComments = (comments ?? []).flatMap((comment) => {
         ) : displayThreads.length > 0 ? (
           <div class="ep-thread-list">{displayThreads.map((thread) => <ThreadPreview thread={thread} />)}</div>
         ) : (
-          <div class="ep-empty"><h3>Noch keine sichtbaren Diskussionen</h3><p>Für deinen aktuellen Zugang sind hier noch keine gestarteten Diskussionen sichtbar.</p><a href="/forum">Kartenforen entdecken →</a></div>
+          <div class="ep-empty"><h3>Noch keine sichtbaren Diskussionen</h3><p>Hier sind noch keine gestarteten Diskussionen sichtbar.</p><a href="/forum">Kartenforen entdecken →</a></div>
         )}
       </section>
       <aside id="antworten" aria-labelledby="ep-comments-title">
@@ -166,7 +156,7 @@ const displayComments = (comments ?? []).flatMap((comment) => {
               <a class="ep-discussion-link" href={`/forum/thread/${comment.thread.slug}`}>Zur Diskussion →</a>
             </article>
           ))}</div>
-        ) : <div class="ep-empty"><p>Unter den letzten zehn Kommentaren sind für deinen aktuellen Zugang keine Antworten sichtbar.</p></div>}
+        ) : <div class="ep-empty"><p>Unter den letzten zehn Kommentaren sind keine Antworten sichtbar.</p></div>}
       </aside>
     </div>
   </div>

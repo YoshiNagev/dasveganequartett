@@ -78,7 +78,7 @@ export default function CreateSuggestedThreadForm({
           Melde dich an, um einen Thread zu diesem Argument zu starten.
         </p>
 
-        <a className="create-thread-link" href="/account/login">
+        <a className="create-thread-link" href={`/account/login?returnTo=${encodeURIComponent(window.location.pathname)}`}>
           Einloggen
         </a>
       </div>

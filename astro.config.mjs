@@ -5,7 +5,7 @@ import sitemap from "@astrojs/sitemap";
 
 const site = "https://dasveganequartett.de";
 
-const publicCardIds = [1, 16, 24, 29, 37, 48];
+const publicCardIds = Array.from({ length: 54 }, (_, index) => index + 1);
 
 const cardPages = publicCardIds.map(
   (id) => `${site}/cards/${id}/`

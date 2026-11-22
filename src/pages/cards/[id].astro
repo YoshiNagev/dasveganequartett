@@ -4,10 +4,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import "../../styles/cards-editorial.css";
 import ThreadPreview from "../../components/forum/ThreadPreview.astro";
 import CreateThreadBox from "../../components/forum/CreateThreadBox";
-import AccessGate from "../../components/access/AccessGate.astro";
 import { cards } from "../../data/cards";
-import { isPublicCardId } from "../../lib/access";
-import { getAccessState } from "../../lib/server/access";
 import { createSupabaseServerClient } from "../../lib/supabaseServer";
 
 export const prerender = false;
@@ -19,13 +16,9 @@ if (!card) {
   return Astro.redirect("/cards");
 }
 
-const access = await getAccessState(Astro.cookies, Astro.request);
-const isPublicCard = isPublicCardId(card.id);
-const canViewCard = isPublicCard || access.hasFullAccess;
 const supabase = createSupabaseServerClient(Astro.cookies, Astro.request);
 
-const { data: threads, error } = canViewCard
-  ? await supabase.from("threads").select(`
+const { data: threads, error } = await supabase.from("threads").select(`
     id,
     card_id,
     title,
@@ -41,8 +34,7 @@ const { data: threads, error } = canViewCard
     `)
       .eq("card_id", card.id)
       .eq("is_hidden", false)
-      .order("created_at", { ascending: false })
-  : { data: null, error: null };
+      .order("created_at", { ascending: false });
 
 if (error) {
   console.error(error);
@@ -59,20 +51,17 @@ const displayThreads =
     createdAt: new Date(thread.created_at).toLocaleDateString("de-DE"),
   })) ?? [];
 
-const availableCards = cards.filter(c => access.hasFullAccess || isPublicCardId(c.id));
-const position = availableCards.findIndex(c => c.id === card.id);
-const previous = availableCards[position - 1];
-const next = availableCards[position + 1];
+const position = cards.findIndex(c => c.id === card.id);
+const previous = cards[position - 1];
+const next = cards[position + 1];
 ---
 <BaseLayout design="editorial"
-  title={canViewCard ? `${card.title} | Argumentkarte` : `Argumentkarte #${card.id} | Käuferbereich`}
-  description={canViewCard ? `Argumentkarte #${card.id}: ${card.title}` : "Diese Argumentkarte gehört zum digitalen Käuferbereich."}
-  noindex={!isPublicCard}
+  title={`${card.title} | Argumentkarte`}
+  description={`Argumentkarte #${card.id}: ${card.title}`}
 >
   <nav class="ec-breadcrumb" aria-label="Brotkrumennavigation"><a href="/cards">← Alle verfügbaren Karten</a><span>Argument {String(card.id).padStart(2,"0")}</span></nav>
-  {canViewCard ? <>
     <section class="ec-detail-hero">
-      <div><p class="ed-kicker">{card.categoryLabel} · {isPublicCard ? "Frei zugänglich" : "Käuferbereich"}</p><h1>„{card.title}“</h1><p class="ec-hero-note">Ein bekanntes Argument. Zeit, genauer hinzusehen.</p>
+      <div><p class="ed-kicker">{card.categoryLabel}</p><h1>„{card.title}“</h1><p class="ec-hero-note">Ein bekanntes Argument. Zeit, genauer hinzusehen.</p>
         <nav class="ec-jump" aria-label="Auf dieser Seite">{card.officialShortAnswer && <a href="#kurzantwort">Kurzantwort ↓</a>}<a href="#einordnung">Einordnung ↓</a><a href="#diskussion">Diskussion ↓</a></nav>
       </div>
       <figure class="ec-detail-image"><CardImage client:load id={card.id} title={card.title} category={card.categoryLabel} priority alt={`Originalkarte ${card.id}: ${card.title}`} /></figure>
@@ -90,6 +79,6 @@ const next = availableCards[position + 1];
         </section>
       </div>
     </div>
+    <section class="ec-prose"><p>Hol dir alle 54 Karten zum Spielen und Diskutieren an den Tisch.</p><a class="ed-button" href="/shop">Kartenspiel bestellen</a></section>
     <nav class="ec-next" aria-label="Weitere verfügbare Argumente">{previous ? <a href={`/cards/${previous.id}`}><span>← Vorherige Karte</span><strong>{previous.title}</strong></a> : <a href="/cards">Zur Kartenübersicht</a>}{next && <a href={`/cards/${next.id}`}><span>Nächste Karte →</span><strong>{next.title}</strong></a>}</nav>
-  </> : <div class="ec-access"><AccessGate returnTo={`/cards/${card.id}`} eyebrow={`Argument #${String(card.id).padStart(2,"0")}`} title="Diese Karte gehört zum vollständigen Deck." message="Melde dich mit deinem freigeschalteten Käuferprofil an oder bestelle ein Deck, um diese Karte, ihre Einordnung und das Forum zu öffnen." /></div>}
 </BaseLayout>

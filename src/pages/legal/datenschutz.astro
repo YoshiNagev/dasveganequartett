@@ -67,11 +67,10 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
         <section class="legal-section">
           <h2>3. Benutzerkonten, Anmeldung, Datenbank und Zugänge</h2>
           <p>
-            Für Benutzerkonten, Anmeldung, Profile, Community-Funktionen,
-            Bestellzuordnungen und digitale Zugänge wird Supabase eingesetzt.
+            Für Benutzerkonten, Anmeldung, Profile, Community-Funktionen und Bestellzuordnungen wird Supabase eingesetzt.
             Dabei können insbesondere E-Mail-Adresse, Benutzerkennung, Nickname,
-            Profilangaben, Anmeldezeitpunkte, Zugangsstatus, Geschenkzugänge und
-            technisch erforderliche Sitzungsdaten verarbeitet werden.
+            Profilangaben, Anmeldezeitpunkte und
+            technisch erforderliche Sitzungsdaten verarbeitet werden. Bei früheren Deck-Zugängen können noch Zuordnungen zu Bestellungen, Konten und Geschenkcodes gespeichert sein.
           </p>
           <p>
             Die Verarbeitung erfolgt zur Bereitstellung des Benutzerkontos und
@@ -111,8 +110,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
             Wenn Nutzerinnen und Nutzer Threads, Kommentare, Vorschläge,
             Bewertungen oder Meldungen veröffentlichen, werden die eingegebenen
             Inhalte zusammen mit der Benutzerkennung und dem Zeitpunkt der
-            Veröffentlichung gespeichert. Öffentliche Beiträge können für andere
-            Besucher sichtbar sein.
+            Veröffentlichung gespeichert. Öffentliche Threads, Kommentare und Argumentvorschläge sind auch ohne Anmeldung lesbar.
           </p>
           <p>
             Die Verarbeitung erfolgt zur Bereitstellung der Community-Funktionen
@@ -132,8 +130,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
             Bei einer Bestellung werden die für die Vertragsabwicklung
             erforderlichen Daten verarbeitet. Dazu gehören insbesondere
             E-Mail-Adresse, Benutzerkennung, Rechnungs- und Lieferanschrift,
-            bestellte Menge, Preis, Versandkosten, Bestell- und Zahlungsstatus
-            sowie die Zuordnung digitaler Zugänge.
+            bestellte Menge, Preis, Versandkosten sowie Bestell- und Zahlungsstatus.
           </p>
           <p>
             Die Verarbeitung erfolgt zur Durchführung des Vertrags und zur
@@ -221,8 +218,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
           <p>
             Für Anmeldung und Sitzungsverwaltung speichert Supabase technisch
             erforderliche Authentifizierungsinformationen im Browser. Dadurch
-            können eingeloggte Nutzerinnen und Nutzer geschützte Konto-, Zugangs-
-            und Community-Funktionen verwenden, ohne sich bei jedem Seitenaufruf
+            können eingeloggte Nutzerinnen und Nutzer Konto- und Community-Funktionen verwenden, ohne sich bei jedem Seitenaufruf
             erneut anmelden zu müssen.
           </p>
           <p>

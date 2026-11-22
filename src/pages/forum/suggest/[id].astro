@@ -4,17 +4,14 @@ import ForumNav from "../../../components/forum/ForumNav.astro";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import ThreadPreview from "../../../components/forum/ThreadPreview.astro";
 import CreateSuggestedThreadForm from "../../../components/forum/CreateSuggestedThreadForm";
-import AccessGate from "../../../components/access/AccessGate.astro";
-import { getAccessState } from "../../../lib/server/access";
 import { createSupabaseServerClient } from "../../../lib/supabaseServer";
 
 export const prerender = false;
 
 const { id } = Astro.params;
-const access = await getAccessState(Astro.cookies, Astro.request);
 const supabase = createSupabaseServerClient(Astro.cookies, Astro.request);
 
-const { data: argument, error } = access.hasFullAccess ? await supabase
+const { data: argument, error } = await supabase
   .from("suggested_arguments")
   .select(`
     id,
@@ -41,9 +38,9 @@ const { data: argument, error } = access.hasFullAccess ? await supabase
   `)
   .eq("id", id)
   .eq("is_hidden", false)
-  .maybeSingle() : { data: null, error: null };
+  .maybeSingle();
 
-if (access.hasFullAccess && (error || !argument)) {
+if (error || !argument) {
   return Astro.redirect("/forum/suggest");
 }
 
@@ -62,11 +59,9 @@ const argumentProfile = Array.isArray(argument?.profiles)
   : argument?.profiles;
 ---
 
-<BaseLayout design="editorial" title={argument ? `${argument.title} · Vorgeschlagenes Argument` : "Vorgeschlagenes Argument · Käuferforum"} noindex={true}>
+<BaseLayout design="editorial" title={`${argument.title} · Vorgeschlagenes Argument`} noindex={true}>
   <div class="ef-forum">
   <ForumNav currentPath={Astro.url.pathname} />
-  {access.hasFullAccess && argument ? (
-    <>
   <section class="thread-page">
     <a class="back-link" href="/forum/suggest">
       ← Zurück zu vorgeschlagenen Argumenten
@@ -121,9 +116,5 @@ const argumentProfile = Array.isArray(argument?.profiles)
       </div>
     </section>
   </section>
-    </>
-  ) : (
-    <AccessGate returnTo={`/forum/suggest/${id}`} eyebrow="Käuferforum" />
-  )}
   </div>
 </BaseLayout>

@@ -17,11 +17,5 @@ export async function syncRefunds(paymentIntentId: string) {
    ...(summary.status === "succeeded" ? { status: "refunded" } : {}),
  }).eq("id",order.id);
  if (saveError) throw saveError;
- if (summary.status === "succeeded") {
-   const { error: licenseError } = await supabaseAdmin.from("access_licenses")
-     .update({ status: "revoked", revoked_at: new Date().toISOString(), claim_token_hash: null })
-     .eq("order_id",order.id).neq("status","revoked");
-   if (licenseError) throw licenseError;
- }
  return { ...summary, refunds };
 }

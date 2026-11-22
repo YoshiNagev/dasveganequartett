@@ -58,7 +58,7 @@ export default function CreateThreadBox({ cardId }: Props) {
           Thread erstellen
         </a>
       ) : (
-        <a className="create-thread-link" href="/account/login">
+        <a className="create-thread-link" href={`/account/login?returnTo=${encodeURIComponent(window.location.pathname)}`}>
           Einloggen
         </a>
       )}

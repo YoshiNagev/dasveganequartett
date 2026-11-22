@@ -176,7 +176,7 @@ async function saveCheckoutSession(
         total_cents: expectedQuote.totalCents,
         currency: expectedQuote.currency,
         status,
-        customer_email: session.customer_details?.email ?? null,
+        customer_email: session.customer_details?.email ?? session.customer_email ?? null,
         shipping_name: shipping.name,
         shipping_address: shipping.address,
         stripe_checkout_session_id: session.id,
@@ -232,19 +232,6 @@ async function sendConfirmationIfNeeded(
     return;
   }
 
-  if (!order.customer_email) {
-    await supabaseAdmin
-      .from("orders")
-      .update({
-        confirmation_email_status: "failed",
-        confirmation_email_error:
-          "Keine Kunden-E-Mail in der Stripe-Session vorhanden.",
-      })
-      .eq("id", order.id);
-
-    return;
-  }
-
   const { data: claimed, error: claimError } =
     await supabaseAdmin.rpc(
       "claim_order_confirmation_email",
@@ -260,10 +247,20 @@ async function sendConfirmationIfNeeded(
   }
 
   if (!claimed) {
+    const { data: current, error } = await supabaseAdmin.from("orders")
+      .select("status, confirmation_email_sent_at")
+      .eq("id", order.id).single();
+    if (error) throw error;
+    if (["paid", "shipped"].includes(current.status) && !current.confirmation_email_sent_at) {
+      throw new Error("Die Bestellbestätigung ist noch in Bearbeitung.");
+    }
     return;
   }
 
   try {
+    if (!order.customer_email) {
+      throw new Error("Keine Kunden-E-Mail in der Stripe-Session vorhanden.");
+    }
     const resendId = await sendOrderConfirmationEmail(order);
 
     const { error: updateError } = await supabaseAdmin
@@ -293,7 +290,8 @@ async function sendConfirmationIfNeeded(
         confirmation_email_status: "failed",
         confirmation_email_error: message.slice(0, 2000),
       })
-      .eq("id", order.id);
+      .eq("id", order.id)
+      .is("confirmation_email_sent_at", null);
 
     throw error;
   }
@@ -304,19 +302,6 @@ async function processCheckoutSession(
   eventType: string
 ): Promise<void> {
   const order = await saveCheckoutSession(session, eventType);
-
-  if (["paid", "shipped"].includes(order.status)) {
-    const { error } = await supabaseAdmin.rpc(
-      "provision_order_access_licenses",
-      { target_order_id: order.id }
-    );
-
-    if (error) {
-      throw new Error(
-        `Digitale Zugänge konnten nicht angelegt werden: ${error.message}`
-      );
-    }
-  }
 
   await sendConfirmationIfNeeded(order);
 }

@@ -125,7 +125,7 @@ export default function CommentForm({
           Melde dich an, um zu antworten.
         </p>
 
-        <a className="create-thread-link" href="/account/login">
+        <a className="create-thread-link" href={`/account/login?returnTo=${encodeURIComponent(window.location.pathname)}`}>
           Einloggen
         </a>
       </div>

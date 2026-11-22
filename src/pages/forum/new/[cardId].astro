@@ -3,10 +3,9 @@ import "../../../styles/forum-editorial.css";
 import ForumNav from "../../../components/forum/ForumNav.astro";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import CreateThreadForm from "../../../components/forum/CreateThreadForm";
-import AccessGate from "../../../components/access/AccessGate.astro";
 import { cards } from "../../../data/cards";
-import { isPublicCardId } from "../../../lib/access";
-import { getAccessState } from "../../../lib/server/access";
+
+import { createSupabaseServerClient } from "../../../lib/supabaseServer";
 
 export const prerender = false;
 
@@ -17,15 +16,14 @@ if (!card) {
   return Astro.redirect("/forum");
 }
 
-const access = await getAccessState(Astro.cookies, Astro.request);
-const canUseForum = isPublicCardId(card.id) || access.hasFullAccess;
+const supabase = createSupabaseServerClient(Astro.cookies, Astro.request);
+const { data: { user } } = await supabase.auth.getUser();
+if (!user) return Astro.redirect(`/account/login?returnTo=${encodeURIComponent(Astro.url.pathname)}`);
 ---
 
 <BaseLayout design="editorial" title={`Thread erstellen · ${card.title}`} noindex={true}>
   <div class="ef-forum">
   <ForumNav currentPath={Astro.url.pathname} />
-  {canUseForum ? (
-    <>
   <section class="create-thread-page">
     <a href={`/cards/${card.id}`} class="back-link">
       ← Zurück zur Karte
@@ -46,9 +44,5 @@ const canUseForum = isPublicCardId(card.id) || access.hasFullAccess;
       cardTitle={card.title}
     />
   </section>
-    </>
-  ) : (
-    <AccessGate returnTo={`/forum/new/${card.id}`} eyebrow="Käuferforum" />
-  )}
   </div>
 </BaseLayout>

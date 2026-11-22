@@ -9,11 +9,7 @@ const replyTo =
   import.meta.env.ORDER_EMAIL_REPLY_TO ||
   "kontakt@dasveganequartett.de";
 
-if (!apiKey) {
-  throw new Error("RESEND_API_KEY fehlt.");
-}
 
-const resend = new Resend(apiKey);
 
 type Address = {
   line1?: string | null;
@@ -100,9 +96,7 @@ Gesamt: ${euro(order.total_cents)}
 ${wording.delivery}
 ${wording.processing}
 
-Dein digitaler Zugang:
-Der erste Deck-Zugang wurde automatisch für dein beim Kauf verwendetes Profil aktiviert. Weitere Deck-Zugänge kannst du als Geschenk weitergeben:
-https://dasveganequartett.de/account/access
+Entdecke die 54 Argumente schon vor der Lieferung auf https://dasveganequartett.de/cards
 
 Lieferadresse:
 ${lines(order).join("\n")}
@@ -171,9 +165,9 @@ function htmlVersion(order: ConfirmationOrder) {
               </div>
 
               <div style="margin-top:18px;padding:18px 20px;border:1px solid #d4c7b2;border-radius:4px;background:#ece4d5;color:#302c21;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6;">
-                <div style="color:#2d4932;font-size:13px;font-weight:800;text-transform:uppercase;font-family:Arial,Helvetica,sans-serif;line-height:1.6;">Digitaler Käuferzugang</div>
-                <p style="margin:8px 0 0;color:#645d51;line-height:1.6;font-family:Arial,Helvetica,sans-serif;font-size:16px;">Der erste Deck-Zugang wurde für dein beim Kauf verwendetes Profil aktiviert. Weitere Zugänge kannst du als Geschenk weitergeben.</p>
-                <a href="https://dasveganequartett.de/account/access" style="display:inline-block;margin-top:14px;color:#2d4932;padding:12px 18px;background:#2d4932;color:#fffaf0;border-radius:4px;text-decoration:none;font-weight:700;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6;">Zugänge verwalten</a>
+                <div style="color:#2d4932;font-size:13px;font-weight:800;text-transform:uppercase;font-family:Arial,Helvetica,sans-serif;line-height:1.6;">Die Karten zum Nachlesen</div>
+                <p style="margin:8px 0 0;color:#645d51;line-height:1.6;font-family:Arial,Helvetica,sans-serif;font-size:16px;">Bis dein Deck ankommt, kannst du alle 54 Argumente online entdecken.</p>
+                <a href="https://dasveganequartett.de/cards" style="display:inline-block;margin-top:14px;color:#2d4932;padding:12px 18px;background:#2d4932;color:#fffaf0;border-radius:4px;text-decoration:none;font-weight:700;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6;">Alle Karten entdecken</a>
               </div>
 
               <h2 style="margin:26px 0 10px;font-size:24px;color:#302c21;font-family:Georgia,Times,serif;line-height:1.6;">Lieferadresse</h2>
@@ -201,6 +195,8 @@ function htmlVersion(order: ConfirmationOrder) {
 export async function sendOrderConfirmationEmail(
   order: ConfirmationOrder
 ): Promise<string> {
+  if (!apiKey) throw new Error("RESEND_API_KEY fehlt.");
+  const resend = new Resend(apiKey);
   const { data, error } = await resend.emails.send(
     {
       from: fromAddress,

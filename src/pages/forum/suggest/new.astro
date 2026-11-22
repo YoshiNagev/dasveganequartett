@@ -3,18 +3,13 @@ import "../../../styles/forum-editorial.css";
 import ForumNav from "../../../components/forum/ForumNav.astro";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import SuggestArgumentForm from "../../../components/forum/SuggestArgumentForm";
-import AccessGate from "../../../components/access/AccessGate.astro";
-import { getAccessState } from "../../../lib/server/access";
 
 export const prerender = false;
-const access = await getAccessState(Astro.cookies, Astro.request);
 ---
 
 <BaseLayout design="editorial" title="Argument vorschlagen" noindex={true}>
   <div class="ef-forum">
   <ForumNav currentPath={Astro.url.pathname} />
-  {access.hasFullAccess ? (
-    <>
   <section class="create-thread-page">
     <a class="back-link" href="/forum/suggest">
       ← Zurück zu vorgeschlagenen Argumenten
@@ -33,9 +28,5 @@ const access = await getAccessState(Astro.cookies, Astro.request);
       <SuggestArgumentForm client:load />
     </div>
   </section>
-    </>
-  ) : (
-    <AccessGate returnTo="/forum/suggest/new" eyebrow="Käuferforum" />
-  )}
   </div>
 </BaseLayout>
