@@ -35,3 +35,13 @@ test("Shop nennt Lieferfrist und Bearbeitungszeit getrennt", () => {
   assert.match(offer.processingNote, /Montag bis Freitag/);
   assert.doesNotMatch(offer.deliveryNote, /Vorbestellung|Versand ab/);
 });
+
+test("Neue Bestellungen zeigen den Hinweis zur Bearbeitung rund um Weihnachten", () => {
+  const before = getSalesOffer(new Date("2026-11-21T22:59:59Z"));
+  const after = getSalesOffer(new Date("2026-11-21T23:00:00Z"));
+  assert.equal(before.extendedDelivery, false);
+  assert.equal(after.extendedDelivery, true);
+  assert.match(after.deliveryNote, /bis zu zwei Wochen nach Weihnachten bearbeiten/);
+  assert.match(after.deliveryNote, /Vor Weihnachten ist also auch noch möglich/);
+  assert.doesNotMatch(after.processingNote, /Arbeitstage/);
+});

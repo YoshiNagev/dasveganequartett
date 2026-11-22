@@ -1,4 +1,5 @@
 ---
+import DeliveryNotice from "../components/DeliveryNotice.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import EditorialCardFan from "../components/landing/EditorialCardFan.astro";
 import { preorderConfig, getSalesOffer } from "../data/preorderConfig";
@@ -13,6 +14,7 @@ const modes = [
 <BaseLayout title="Das Vegane Quartett" design="editorial"
   description="Diese Diskussion kennst du schon. Entdecke 54 typische Einwände gegen Veganismus als Kartenspiel – mit drei Spielmodi, Quellen und ausführlichen Einordnungen."
   image="/images/preorder/product-01.jpeg">
+  {offer.extendedDelivery && <DeliveryNotice message={offer.deliveryNote} />}
   <section class="ed-hero" aria-labelledby="hero-title">
     <div class="ed-hero-copy">
       <p class="ed-kicker">Das Kartenspiel von Yoshi</p>

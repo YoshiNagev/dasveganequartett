@@ -8,6 +8,7 @@ export const preorderConfig = {
   estimatedShippingDate: "20. November 2026",
   processingWorkdays: 6,
   deliveryWorkdays: 9,
+  extendedDeliveryStartsAt: "2026-11-22T00:00:00+01:00",
   preorderOpen: true,
   contactEmail: "kontakt@dasveganequartett.de",
 } as const;
@@ -18,14 +19,20 @@ export type AllowedPreorderQuantity =
 export function getSalesOffer(now: Date = new Date()) {
   const isPreorder = now.getTime() < Date.parse(preorderConfig.shopStartsAt);
   const unitPrice = isPreorder ? preorderConfig.presalePrice : preorderConfig.regularPrice;
+  const extendedDelivery = now.getTime() >= Date.parse(preorderConfig.extendedDeliveryStartsAt);
   const deliveryNote = isPreorder
     ? `Vorbestellung. Versand ab ${preorderConfig.estimatedShippingDate}.`
+    : extendedDelivery
+    ? "Das Lager ist fast leer, die zweite Auflage ist unterwegs! Es kann sein, dass ich deine Bestellung erst bis zu zwei Wochen nach Weihnachten bearbeiten kann, eine genaue Zeit kann ich leider nicht angeben. Vor Weihnachten ist also auch noch möglich."
     : `Lieferung innerhalb Deutschlands innerhalb von ${preorderConfig.deliveryWorkdays} Arbeitstagen nach Zahlungseingang.`;
-  const processingNote = `Ich verschicke in der Regel freitags oder montags. Die Bearbeitung bis zur Übergabe an DHL dauert bis zu ${preorderConfig.processingWorkdays} Arbeitstage. Arbeitstage sind Montag bis Freitag, ausgenommen Feiertage.`;
+  const processingNote = extendedDelivery
+    ? "Die Angabe bezieht sich auf die Bearbeitung deiner Bestellung."
+    : `Ich verschicke in der Regel freitags oder montags. Die Bearbeitung bis zur Übergabe an DHL dauert bis zu ${preorderConfig.processingWorkdays} Arbeitstage. Arbeitstage sind Montag bis Freitag, ausgenommen Feiertage.`;
 
   return {
     isPreorder,
     unitPrice,
+    extendedDelivery,
     navigationLabel: isPreorder ? "Vorbestellen" : "Shop",
     deliveryNote,
     processingNote,
