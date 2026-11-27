@@ -71,7 +71,7 @@ const faqGroups = [
       {
         question: "Ist das Spiel bereits produziert?",
         answer:
-          offer.isPreorder ? "Ja. Die erste Auflage ist fertig produziert und bereits eingetroffen. Der Versand der Vorbestellungen beginnt am 20. November 2026." : "Ja. Die erste Auflage ist fertig produziert. Du kannst das Deck im Shop bestellen.",
+          offer.isPreorder ? "Ja. Die erste Auflage ist fertig produziert und bereits eingetroffen. Der Versand der Vorbestellungen beginnt am 20. November 2026." : offer.secondEdition ? offer.deliveryNote : "Ja. Die erste Auflage ist fertig produziert. Du kannst das Deck im Shop bestellen.",
       },
       {
         question: "Wie viel kostet Das Vegane Quartett?",

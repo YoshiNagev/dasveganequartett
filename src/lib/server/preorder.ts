@@ -22,6 +22,7 @@ export type ServerPreorderQuote = {
   totalCents: number;
   currency: "eur";
   estimatedShippingDate: string;
+  secondEdition: boolean;
   isPreorder: boolean;
   deliveryNote: string;
   processingNote: string;
@@ -63,6 +64,7 @@ export function createServerPreorderQuote(
   return {
     quantity,
     isPreorder: offer.isPreorder,
+    secondEdition: offer.secondEdition,
     deliveryNote: offer.deliveryNote,
     processingNote: offer.processingNote,
     pricedAt: now.toISOString(),
@@ -71,7 +73,6 @@ export function createServerPreorderQuote(
     shippingCostCents,
     totalCents,
     currency: "eur",
-    estimatedShippingDate:
-      preorderConfig.estimatedShippingDate,
+    estimatedShippingDate: offer.secondEdition ? "Voraussichtlich rund um Neujahr 2027" : preorderConfig.estimatedShippingDate,
   };
 }

@@ -216,6 +216,7 @@ async function saveCheckoutSession(
 
   return {
     ...order,
+    secondEdition: metadata.edition === "2",
     is_preorder: expectedQuote.isPreorder,
     delivery_note: metadata.delivery_note || expectedQuote.deliveryNote,
     processing_note: metadata.processing_note || expectedQuote.processingNote,

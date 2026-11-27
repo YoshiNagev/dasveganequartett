@@ -46,7 +46,7 @@ const productImages = [
 <BaseLayout design="editorial" title={offer.isPreorder ? "Das Vegane Quartett vorbestellen" : "Shop · Das Vegane Quartett"}
   canonical="/shop"
   description={`Das Vegane Quartett: ${offer.unitPrice} € pro Deck, ${preorderConfig.shippingCost} € Versand innerhalb Deutschlands. ${offer.deliveryNote}`}>
-  {offer.extendedDelivery && <DeliveryNotice message={offer.deliveryNote} />}
+  {offer.secondEdition && <DeliveryNotice title={offer.deliveryNote} message={offer.processingNote} />}
   <div class="ep-shop">
     <header class="ep-heading"><p class="ed-kicker">Das Kartenspiel von Yoshi · {offer.isPreorder ? "Vorverkauf" : "Shop"}</p><h1>Ein Deck.<br />Viel Gesprächsstoff.</h1><p>54 bekannte Einwände gegen Veganismus. Zum Hinterfragen, Kontern und gemeinsamen Spielen.</p></header>
     <div class="ep-columns">

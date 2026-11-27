@@ -21,6 +21,7 @@ type Address = {
 };
 
 export type ConfirmationOrder = {
+  secondEdition?: boolean;
   is_preorder?: boolean;
   delivery_note?: string;
   processing_note?: string;
@@ -192,6 +193,35 @@ function htmlVersion(order: ConfirmationOrder) {
 </html>`;
 }
 
+function secondEditionMail(order: ConfirmationOrder) {
+  const greeting = order.shipping_name ? `Hallo ${order.shipping_name},` : "Hallo,";
+  const intro = "Vielen Dank für deine Bestellung! Deine Zahlung ist eingegangen. Du erhältst dein Quartett aus der zweiten Auflage.";
+  const shipping = "Ich warte gerade selbst auf die neuen Decks. Sobald sie bei mir eintreffen, packe und verschicke ich die offenen Bestellungen. Ich peile dafür die Zeit rund um Neujahr an. Je nachdem, wann die Decks ankommen, kann ich früher oder später verschicken. Eine Lieferung vor Weihnachten kann ich dir deshalb nicht versprechen.";
+  const summary = [
+    `Deine Bestellung ${order.order_number}`,
+    `${order.quantity} × Das Vegane Quartett · ${euro(order.quantity * order.unit_price_cents)}`,
+    `Versand · ${euro(order.shipping_cost_cents)}`,
+    `Bereits bezahlt · ${euro(order.total_cents)}`,
+  ];
+  const address = ["Deine Lieferadresse", ...lines(order)];
+  const contact = "Du musst nichts weiter tun. Wenn du zwischendurch ein Update zur zweiten Auflage möchtest oder eine Frage zu deiner Bestellung hast, antworte einfach auf diese Mail.";
+  const browse = "Bis dein Deck da ist, kannst du hier schon durch alle 54 Argumentkarten stöbern.";
+  const cardsUrl = "https://dasveganequartett.de/cards";
+  const closing = ["Liebe Grüße", "Yoshi"];
+  const paragraphs = [greeting, intro, shipping, summary.join("\n"), address.join("\n"), contact];
+  return {
+    subject: `Deine Bestellung ${order.order_number} – Das Vegane Quartett, zweite Auflage`,
+    text: [...paragraphs, `${browse} ${cardsUrl}`, closing.join("\n")].join("\n\n"),
+    html: `<!doctype html><html lang="de"><body style="margin:0;background:#f5efe3;color:#302c21;font:16px/1.6 Arial,sans-serif">
+      <main style="max-width:640px;margin:auto;padding:24px;background:#fffaf0">
+        <img src="https://dasveganequartett.de/images/brand/dvq-logo-email.png" width="112" alt="Das Vegane Quartett">
+        ${paragraphs.map(p => `<p>${esc(p).replaceAll("\n","<br>")}</p>`).join("")}
+        <p><a href="${cardsUrl}">${browse}</a></p>
+        <p>${closing.join("<br>")}</p>
+      </main></body></html>`,
+  };
+}
+
 export async function sendOrderConfirmationEmail(
   order: ConfirmationOrder
 ): Promise<string> {
@@ -202,9 +232,11 @@ export async function sendOrderConfirmationEmail(
       from: fromAddress,
       to: [order.customer_email],
       replyTo,
-      subject: `Deine ${orderWording(order).name} ${order.order_number}`,
-      html: htmlVersion(order),
-      text: textVersion(order),
+      ...(order.secondEdition ? secondEditionMail(order) : {
+        subject: `Deine ${orderWording(order).name} ${order.order_number}`,
+        html: htmlVersion(order),
+        text: textVersion(order),
+      }),
       tags: [
         { name: "email_type", value: "order_confirmation" },
         {

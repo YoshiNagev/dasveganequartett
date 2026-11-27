@@ -105,6 +105,7 @@ export const POST: APIRoute = async ({ request }) => {
         submit: { message: `${quote.deliveryNote} ${quote.processingNote}` },
       },
       metadata: {
+        ...(quote.secondEdition ? { edition: "2" } : {}),
         priced_at: quote.pricedAt,
         sales_phase: quote.isPreorder ? "preorder" : "shop",
         delivery_note: quote.deliveryNote,

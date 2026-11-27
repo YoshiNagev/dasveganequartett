@@ -1,13 +1,13 @@
 ---
-interface Props { message: string }
-const { message } = Astro.props;
+interface Props { title: string; message: string }
+const { title, message } = Astro.props;
 ---
 <aside class="delivery-notice" aria-label="Wichtiger Lieferhinweis">
   <span class="notice-symbol" aria-hidden="true">!</span>
   <div>
-    <strong>Wichtiger Lieferhinweis</strong>
+    <strong>{title}</strong>
     <p>{message}</p>
-    <p>Schreib mir, wenn du auf eine Update-Liste aufgenommen werden willst oder Fragen hast, gerne eine E-Mail an <a href="mailto:kontakt@dasveganequartett.de">kontakt@dasveganequartett.de</a> oder direkt bei Instagram unter <a href="https://www.instagram.com/das_vegane_quartett/">@das_vegane_quartett</a> eine PN. Ich gebe mein bestes, dich auf dem Laufenden zu halten.</p>
+    <p>Wenn du auf meine Update-Liste möchtest oder eine Frage hast, schreib mir gerne an <a href="mailto:kontakt@dasveganequartett.de">kontakt@dasveganequartett.de</a> oder per PN auf Instagram an <a href="https://www.instagram.com/das_vegane_quartett/">@das_vegane_quartett</a>.</p>
     <p>Liebe Grüße<br />Yoshi</p>
   </div>
 </aside>

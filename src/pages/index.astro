@@ -14,7 +14,7 @@ const modes = [
 <BaseLayout title="Das Vegane Quartett" design="editorial"
   description="Diese Diskussion kennst du schon. Entdecke 54 typische Einwände gegen Veganismus als Kartenspiel – mit drei Spielmodi, Quellen und ausführlichen Einordnungen."
   image="/images/preorder/product-01.jpeg">
-  {offer.extendedDelivery && <DeliveryNotice message={offer.deliveryNote} />}
+  {offer.secondEdition && <DeliveryNotice title={offer.deliveryNote} message={offer.processingNote} />}
   <section class="ed-hero" aria-labelledby="hero-title">
     <div class="ed-hero-copy">
       <p class="ed-kicker">Das Kartenspiel von Yoshi</p>
