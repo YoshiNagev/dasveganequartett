@@ -97,7 +97,7 @@ Gesamt: ${euro(order.total_cents)}
 ${wording.delivery}
 ${wording.processing}
 
-Entdecke die 54 Argumente schon vor der Lieferung auf https://dasveganequartett.de/cards
+Entdecke die 54 Ausreden schon vor der Lieferung auf https://dasveganequartett.de/cards
 
 Lieferadresse:
 ${lines(order).join("\n")}
@@ -167,7 +167,7 @@ function htmlVersion(order: ConfirmationOrder) {
 
               <div style="margin-top:18px;padding:18px 20px;border:1px solid #d4c7b2;border-radius:4px;background:#ece4d5;color:#302c21;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6;">
                 <div style="color:#2d4932;font-size:13px;font-weight:800;text-transform:uppercase;font-family:Arial,Helvetica,sans-serif;line-height:1.6;">Die Karten zum Nachlesen</div>
-                <p style="margin:8px 0 0;color:#645d51;line-height:1.6;font-family:Arial,Helvetica,sans-serif;font-size:16px;">Bis dein Deck ankommt, kannst du alle 54 Argumente online entdecken.</p>
+                <p style="margin:8px 0 0;color:#645d51;line-height:1.6;font-family:Arial,Helvetica,sans-serif;font-size:16px;">Bis dein Deck ankommt, kannst du alle 54 Ausreden online entdecken.</p>
                 <a href="https://dasveganequartett.de/cards" style="display:inline-block;margin-top:14px;color:#2d4932;padding:12px 18px;background:#2d4932;color:#fffaf0;border-radius:4px;text-decoration:none;font-weight:700;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6;">Alle Karten entdecken</a>
               </div>
 
@@ -176,7 +176,7 @@ function htmlVersion(order: ConfirmationOrder) {
 
               <p style="margin:26px 0 0;color:#645d51;line-height:1.65;font-family:Arial,Helvetica,sans-serif;font-size:16px;">Ich packe und verschicke dein Quartett persönlich. Bei Fragen kannst du einfach auf diese E-Mail antworten.</p>
 
-              <a href="https://dasveganequartett.de/cards" style="display:inline-block;margin-top:26px;padding:13px 18px;border-radius:4px;background:#2d4932;color:#fffaf0;font-weight:900;text-decoration:none;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6;">Alle Argumente öffnen</a>
+              <a href="https://dasveganequartett.de/cards" style="display:inline-block;margin-top:26px;padding:13px 18px;border-radius:4px;background:#2d4932;color:#fffaf0;font-weight:900;text-decoration:none;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6;">Alle Karten öffnen</a>
             </td>
           </tr>
           <tr>
@@ -205,7 +205,7 @@ function secondEditionMail(order: ConfirmationOrder) {
   ];
   const address = ["Deine Lieferadresse", ...lines(order)];
   const contact = "Du musst nichts weiter tun. Wenn du zwischendurch ein Update zur zweiten Auflage möchtest oder eine Frage zu deiner Bestellung hast, antworte einfach auf diese Mail.";
-  const browse = "Bis dein Deck da ist, kannst du hier schon durch alle 54 Argumentkarten stöbern.";
+  const browse = "Bis dein Deck da ist, kannst du hier schon durch alle 54 Karten stöbern.";
   const cardsUrl = "https://dasveganequartett.de/cards";
   const closing = ["Liebe Grüße", "Yoshi"];
   const paragraphs = [greeting, intro, shipping, summary.join("\n"), address.join("\n"), contact];

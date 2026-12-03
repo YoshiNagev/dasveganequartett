@@ -7,19 +7,19 @@ const offer = getSalesOffer();
 const price = new Intl.NumberFormat("de-DE", { style: "currency", currency: "EUR", maximumFractionDigits: 0 }).format(offer.unitPrice);
 const modes = [
   { title: "Trumpfen / Quartett", text: "Werte vergleichen, Karten gewinnen. Die sechs Bewertungen bringen bekannte Einwände spielerisch auf den Tisch.", number: "01" },
-  { title: "Bootcamp", text: "Argumente prüfen und Antworten üben. Nutzt die Karten, um euer Wissen gemeinsam zu testen und zu erweitern.", number: "02" },
+  { title: "Bootcamp", text: "Ausreden prüfen und Antworten üben. Nutzt die Karten, um euer Wissen gemeinsam zu testen und zu erweitern.", number: "02" },
   { title: "Ice Breaker", text: "Eine Karte ziehen und ins Gespräch kommen. Welche Gedanken löst der Einwand aus? Welche Perspektiven fehlen?", number: "03" },
 ];
 ---
 <BaseLayout title="Das Vegane Quartett" design="editorial"
-  description="Diese Diskussion kennst du schon. Entdecke 54 typische Einwände gegen Veganismus als Kartenspiel – mit drei Spielmodi, Quellen und ausführlichen Einordnungen."
+  description="Diese Diskussion kennst du schon. Entdecke 54 typische Ausreden gegen Veganismus als Kartenspiel – mit drei Spielmodi, Quellen und ausführlichen Einordnungen."
   image="/images/preorder/product-01.jpeg">
   {offer.secondEdition && <DeliveryNotice title={offer.deliveryNote} message={offer.processingNote} />}
   <section class="ed-hero" aria-labelledby="hero-title">
     <div class="ed-hero-copy">
       <p class="ed-kicker">Das Kartenspiel von Yoshi</p>
       <h1 id="hero-title">Diese Diskussion<br />kennst du schon.</h1>
-      <p class="ed-lead">54 typische Einwände gegen Veganismus.<br class="ed-desktop-break" /> Ein Kartenspiel zum Hinterfragen, Kontern und Diskutieren.</p>
+      <p class="ed-lead">54 typische Ausreden gegen Veganismus.<br class="ed-desktop-break" /> Ein Kartenspiel zum Hinterfragen, Kontern und Diskutieren.</p>
       <div class="ed-actions">
         <a class="ed-button" href={preorderConfig.preorderOpen ? "/shop" : `mailto:${preorderConfig.contactEmail}`}>
           {preorderConfig.preorderOpen ? (offer.isPreorder ? "Jetzt vorbestellen" : "Zum Shop") : "Verfügbarkeit anfragen"} <span aria-hidden="true">↗</span>
@@ -44,7 +44,7 @@ const modes = [
     </div>
     <figure class="ed-product-photo">
       <img src="/images/preorder/product-01.jpeg" alt="Das echte Kartendeck mit farbiger Titelkarte auf hellem Untergrund" width="1200" height="1600" loading="lazy" />
-      <figcaption>54 Argumentkarten + Deckkarte. Im transparenten Etui.</figcaption>
+      <figcaption>54 Karten + Deckkarte. Im transparenten Etui.</figcaption>
     </figure>
     <div class="ed-modes">
       <h3>Drei Spielmodi.</h3>
@@ -60,11 +60,11 @@ const modes = [
     <div>
       <p class="ed-kicker">Die Karte ist der Anfang</p>
       <h2 id="knowledge-title">Und was antwortest du?</h2>
-      <p>Zu jedem Argument gibt es eine eigene Seite mit ausführlicher Einordnung, Quellen und Platz für Diskussionen. Der QR-Code auf der Rückseite führt direkt dorthin.</p>
-      <a class="ed-text-link" href="/cards">Alle 54 Argumente entdecken <span aria-hidden="true">↗</span></a>
+      <p>Zu jeder Karte gibt es eine eigene Seite mit ausführlicher Einordnung, Quellen und Platz für Diskussionen. Der QR-Code auf der Rückseite führt direkt dorthin.</p>
+      <a class="ed-text-link" href="/cards">Alle 54 Karten entdecken <span aria-hidden="true">↗</span></a>
     </div>
     <div class="ed-quote">
-      <span class="ed-quote-number">Karte 01 · Philosophische Argumente</span>
+      <span class="ed-quote-number">Karte 01 · Philosophische Ausreden</span>
       <blockquote>„Pflanzen haben<br />auch Gefühle.“</blockquote>
       <a class="ed-text-link" href="/cards/1">Die Einordnung lesen <span aria-hidden="true">↗</span></a>
     </div>
@@ -73,7 +73,7 @@ const modes = [
   <section class="ed-buy ed-section" aria-labelledby="buy-title">
     <div><p class="ed-kicker">Dein nächster Spieleabend</p><h2 id="buy-title">Ein Deck.<br />Viele Perspektiven.</h2></div>
     <div class="ed-buy-copy">
-      <p>54 Argumentkarten und drei Spielmodi für deinen nächsten Spieleabend. Zum Selberspielen oder Verschenken.</p>
+      <p>54 Karten und drei Spielmodi für deinen nächsten Spieleabend. Zum Selberspielen oder Verschenken.</p>
       <p class="ed-small">{preorderConfig.preorderOpen ? offer.deliveryNote : "Aktuelle Verfügbarkeit auf Anfrage"}</p>
     </div>
     <div class="ed-buy-action">

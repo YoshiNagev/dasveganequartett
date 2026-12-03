@@ -37,9 +37,9 @@ export const cards: ArgumentCard[] = [
       "ablenkungsfaktor": 89
     },
     "categorySlug": "philosophie",
-    "categoryLabel": "Philosophische Argumente",
-    "meaning": "Dieses Argument stellt infrage, dass Tiere moralisch relevant seien, Pflanzen jedoch nicht. Befürworter weisen darauf hin, dass Pflanzen auf Licht, Berührung, Trockenheit, Nährstoffmangel und viele andere Umweltreize reagieren können. Manche Pflanzen schließen ihre Blätter bei Berührung, andere senden chemische Warnsignale an benachbarte Pflanzen. weitere Beispiele gibt es zu Genüge.",
-    "notMeaning": "Dieses Argument sagt nicht, dass wir aufhören sollten, überhaupt noch was zu essen. Außerdem sagt es nicht, dass Tierausbeutung gerechtfertigt sei. Es versucht bloß, zu zeigen, dass Veganismus nicht unbedingt die beste Lösung ist, wenn es darum geht, keine Lebewesen zu töten.",
+    "categoryLabel": "Philosophische Ausreden",
+    "meaning": "Diese Ausrede stellt infrage, dass Tiere moralisch relevant seien, Pflanzen jedoch nicht. Befürworter weisen darauf hin, dass Pflanzen auf Licht, Berührung, Trockenheit, Nährstoffmangel und viele andere Umweltreize reagieren können. Manche Pflanzen schließen ihre Blätter bei Berührung, andere senden chemische Warnsignale an benachbarte Pflanzen. weitere Beispiele gibt es zu Genüge.",
+    "notMeaning": "Diese Ausrede sagt nicht, dass wir aufhören sollten, überhaupt noch was zu essen. Außerdem sagt sie nicht, dass Tierausbeutung gerechtfertigt sei. Sie versucht bloß, zu zeigen, dass Veganismus nicht unbedingt die beste Lösung ist, wenn es darum geht, keine Lebewesen zu töten.",
     "commonFormulations": [
       "Pflanzen haben doch auch Gefühle.",
       "Dein Gemüse schreit auch!"
@@ -60,9 +60,9 @@ export const cards: ArgumentCard[] = [
       "ablenkungsfaktor": 63
     },
     "categorySlug": "philosophie",
-    "categoryLabel": "Philosophische Argumente",
-    "meaning": "Befürworter dieses Arguments meinen, dass veganwerden nichts beziehungsweise nahezu nichts bewirken würde, da die Tiere dann von jemand anderem ausgebeutet werden würden. Eine einzige Person kann das etablierte System nicht ändern.",
-    "notMeaning": "Das Argument verneint nicht, dass Tierhaltung moralisch verwerflich sei. Es meint nur, dass dass der Unterschied, den eine einzelne Person bewirken kann, praktisch gesehen zu vernachlässigen sei.",
+    "categoryLabel": "Philosophische Ausreden",
+    "meaning": "Befürworter dieser Ausrede meinen, dass veganwerden nichts beziehungsweise nahezu nichts bewirken würde, da die Tiere dann von jemand anderem ausgebeutet werden würden. Eine einzige Person kann das etablierte System nicht ändern.",
+    "notMeaning": "Die Ausrede verneint nicht, dass Tierhaltung moralisch verwerflich sei. Sie meint nur, dass der Unterschied, den eine einzelne Person bewirken kann, praktisch gesehen zu vernachlässigen sei.",
     "commonFormulations": [
       "Ein einzelner Veganer ändert doch gar nichts.",
       "Wenn ich vegan werde, würden halt andere Menschen die Tiere essen, die ich sonst gegessen hätte.",
@@ -84,9 +84,9 @@ export const cards: ArgumentCard[] = [
       "ablenkungsfaktor": 80
     },
     "categorySlug": "philosophie",
-    "categoryLabel": "Philosophische Argumente",
-    "meaning": "Befürworter dieses Arguments beziehen sich auf das Gute im Menschen. Die Menschheit besteht aus hauptsächlich guten Menschen, also kann es gar nicht sein, dass der Konsum von Tierprodukten so verwerflich sei.",
-    "notMeaning": "Dieses Argument versucht nicht, zu zeigen, dass Veganismus eine unzureichende Lösung für ein Problem sei. Stattdessen versucht es, zu zeigen, dass nicht-vegan-sein gar kein gravierendes Problem sei.",
+    "categoryLabel": "Philosophische Ausreden",
+    "meaning": "Befürworter dieser Ausrede beziehen sich auf das Gute im Menschen. Die Menschheit besteht aus hauptsächlich guten Menschen, also kann es gar nicht sein, dass der Konsum von Tierprodukten so verwerflich sei.",
+    "notMeaning": "Diese Ausrede versucht nicht, zu zeigen, dass Veganismus eine unzureichende Lösung für ein Problem sei. Stattdessen versucht sie, zu zeigen, dass nicht-vegan-sein gar kein gravierendes Problem sei.",
     "commonFormulations": [
       "Wenn es so schlimm wäre, würden es nicht alle machen.",
       "Die Mehrheit kann doch nicht komplett falsch liegen.",
@@ -108,9 +108,9 @@ export const cards: ArgumentCard[] = [
       "ablenkungsfaktor": 58
     },
     "categorySlug": "philosophie",
-    "categoryLabel": "Philosophische Argumente",
-    "meaning": "Befürworter dieses Arguments begründen den Konsum von Tierprodukten mit dem Fakt, dass dem toten Tier im Supermarkt nicht mehr geholfen werden kann. Dementsprechend sei es sogar eine Verschwendung, das Stück Fleisch nicht zu kaufen.",
-    "notMeaning": "Dieses Argument meint, nicht vegan zu sein, sei kein großes Problem, da der Schaden ja schon angerichtet wurde. Das Tier jetzt zu essen, macht wenigstes das beste aus dieser Situation.",
+    "categoryLabel": "Philosophische Ausreden",
+    "meaning": "Befürworter dieser Ausrede begründen den Konsum von Tierprodukten mit dem Fakt, dass dem toten Tier im Supermarkt nicht mehr geholfen werden kann. Dementsprechend sei es sogar eine Verschwendung, das Stück Fleisch nicht zu kaufen.",
+    "notMeaning": "Diese Ausrede meint, nicht vegan zu sein, sei kein großes Problem, da der Schaden ja schon angerichtet wurde. Das Tier jetzt zu essen, macht wenigstes das beste aus dieser Situation.",
     "commonFormulations": [
       "Für das Tier im Supermarkt ist es bereits zu spät.",
       "Das Tier ist ja bereits tot.",
@@ -132,9 +132,9 @@ export const cards: ArgumentCard[] = [
       "ablenkungsfaktor": 33
     },
     "categorySlug": "philosophie",
-    "categoryLabel": "Philosophische Argumente",
-    "meaning": "Dieses Argument rechtfertigt das Töten nichtmenschlicher Tiere mit einer Art Hierarchie. Wir haben den Tieren einen Platz in dieser Welt geschaffen, den sie ohne uns nicht hätten, was uns das Recht gibt, Ihnen diesen Platz auch wieder zu nehmen.",
-    "notMeaning": "Dieses Argument behauptet nicht, dass wir das Recht haben, alles mit den Tieren zu tun, das uns gefällt. Diese Hierarchie gäbe uns lediglich das Recht, sie zu töten, nicht aber, sie zu foltern.",
+    "categoryLabel": "Philosophische Ausreden",
+    "meaning": "Diese Ausrede rechtfertigt das Töten nichtmenschlicher Tiere mit einer Art Hierarchie. Wir haben den Tieren einen Platz in dieser Welt geschaffen, den sie ohne uns nicht hätten, was uns das Recht gibt, Ihnen diesen Platz auch wieder zu nehmen.",
+    "notMeaning": "Diese Ausrede behauptet nicht, dass wir das Recht haben, alles mit den Tieren zu tun, das uns gefällt. Diese Hierarchie gäbe uns lediglich das Recht, sie zu töten, nicht aber, sie zu foltern.",
     "commonFormulations": [
       "Ohne uns gäbe es diese Tiere gar nicht.",
       "Die Tiere verdanken uns ihr Leben."
@@ -155,9 +155,9 @@ export const cards: ArgumentCard[] = [
       "ablenkungsfaktor": 79
     },
     "categorySlug": "philosophie",
-    "categoryLabel": "Philosophische Argumente",
-    "meaning": "Dieses Argument beruft sich auf Genuss, Endlichkeit und Lebensfreude. Es stellt moralische Einschränkungen als unnötigen Verzicht dar.",
-    "notMeaning": "Es sagt nicht, dass durch Tierprodukte kein Leid entstünde. Stattdessen zieht es den eigenen Genuss den Tieren vor.",
+    "categoryLabel": "Philosophische Ausreden",
+    "meaning": "Diese Ausrede beruft sich auf Genuss, Endlichkeit und Lebensfreude. Sie stellt moralische Einschränkungen als unnötigen Verzicht dar.",
+    "notMeaning": "Sie sagt nicht, dass durch Tierprodukte kein Leid entstünde. Stattdessen zieht es den eigenen Genuss den Tieren vor.",
     "commonFormulations": [
       "Man lebt nur einmal.",
       "Gönn dir doch einfach.",
@@ -179,9 +179,9 @@ export const cards: ArgumentCard[] = [
       "ablenkungsfaktor": 56
     },
     "categorySlug": "philosophie",
-    "categoryLabel": "Philosophische Argumente",
-    "meaning": "Dieses Argument akzeptiert teilweise, dass Tierausbeutung problematisch sein kann, zieht daraus aber nur eine Reduktionsforderung. Befürworter stellen seltenen Konsum als vernünftigen Mittelweg dar: weniger Fleisch, weniger Schuld, weniger Extrem. Es appelliert an Maßhalten, Kompromissbereitschaft und das Gefühl, dass kleine Mengen moralisch kaum ins Gewicht fallen.",
-    "notMeaning": "Das Argument zeigt nicht, dass Tierausbeutung gerechtfertigt sei. Es wägt lediglich ein Extrem mit einem anderen ab und versucht, einen guten Mittelweg zu finden.",
+    "categoryLabel": "Philosophische Ausreden",
+    "meaning": "Diese Ausrede akzeptiert teilweise, dass Tierausbeutung problematisch sein kann, zieht daraus aber nur eine Reduktionsforderung. Befürworter stellen seltenen Konsum als vernünftigen Mittelweg dar: weniger Fleisch, weniger Schuld, weniger Extrem. Sie appelliert an Maßhalten, Kompromissbereitschaft und das Gefühl, dass kleine Mengen moralisch kaum ins Gewicht fallen.",
+    "notMeaning": "Die Ausrede zeigt nicht, dass Tierausbeutung gerechtfertigt sei. Sie wägt lediglich ein Extrem mit einem anderen ab und versucht, einen guten Mittelweg zu finden.",
     "commonFormulations": [
       "Alles in Maßen.",
       "Einmal die Woche Fleisch ist doch okay.",
@@ -204,9 +204,9 @@ export const cards: ArgumentCard[] = [
       "ablenkungsfaktor": 84
     },
     "categorySlug": "philosophie",
-    "categoryLabel": "Philosophische Argumente",
-    "meaning": "Dieses Argument nutzt eine extreme Notsituation, um die Alltagstauglichkeit von Veganismus infrage zu stellen. Befürworter wollen zeigen, dass Veganismus keine absolut ausnahmslose Regel sein könne, wenn selbst Veganer in einer Überlebenssituation Tiere essen würden. Es verschiebt die Diskussion von normalen Konsumentscheidungen zu Grenzfällen.",
-    "notMeaning": "Das Argument zeigt nicht, dass Tierprodukte in einer normalen Supermarkt- oder Restaurant-Situation notwendig sind. Stattdessen versucht das Argument lediglich, zu begründen, warum Veganismus keine universelle Lösung für alle Menschen in allen Situationen sein kann.",
+    "categoryLabel": "Philosophische Ausreden",
+    "meaning": "Diese Ausrede nutzt eine extreme Notsituation, um die Alltagstauglichkeit von Veganismus infrage zu stellen. Befürworter wollen zeigen, dass Veganismus keine absolut ausnahmslose Regel sein könne, wenn selbst Veganer in einer Überlebenssituation Tiere essen würden. Sie verschiebt die Diskussion von normalen Konsumentscheidungen zu Grenzfällen.",
+    "notMeaning": "Die Ausrede zeigt nicht, dass Tierprodukte in einer normalen Supermarkt- oder Restaurant-Situation notwendig sind. Stattdessen versucht die Ausrede lediglich, zu begründen, warum Veganismus keine universelle Lösung für alle Menschen in allen Situationen sein kann.",
     "commonFormulations": [
       "Auf einer einsamen Insel würdest du auch Tiere essen.",
       "Was wäre, wenn du sonst verhungerst?",
@@ -229,9 +229,9 @@ export const cards: ArgumentCard[] = [
       "ablenkungsfaktor": 30
     },
     "categorySlug": "philosophie",
-    "categoryLabel": "Philosophische Argumente",
-    "meaning": "Dieses Argument stellt die Leidensfähigkeit von Tieren infrage. Befürworter verlangen eine besonders hohe Gewissheit darüber, ob Tiere Schmerz bewusst erleben, bevor ihnen moralische Rücksicht eingeräumt wird. Es versucht, Unsicherheit über inneres Erleben gegen die vegane Position zu verwenden.",
-    "notMeaning": "Das Argument beweist nicht, dass Tiere keine Schmerzen oder kein Leid empfinden. Es verlangt lediglich, dass tierisches Empfinden ohne Zweifel bewiesen werden muss, bevor wir sie ethisch in Erwägung ziehen.",
+    "categoryLabel": "Philosophische Ausreden",
+    "meaning": "Diese Ausrede stellt die Leidensfähigkeit von Tieren infrage. Befürworter verlangen eine besonders hohe Gewissheit darüber, ob Tiere Schmerz bewusst erleben, bevor ihnen moralische Rücksicht eingeräumt wird. Sie versucht, Unsicherheit über inneres Erleben gegen die vegane Position zu verwenden.",
+    "notMeaning": "Die Ausrede beweist nicht, dass Tiere keine Schmerzen oder kein Leid empfinden. Sie verlangt lediglich, dass tierisches Empfinden ohne Zweifel bewiesen werden muss, bevor wir sie ethisch in Erwägung ziehen.",
     "commonFormulations": [
       "Vielleicht spüren Tiere gar keinen Schmerz.",
       "Das sind doch nur Reflexe.",
@@ -255,8 +255,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "natur-kultur-religion",
     "categoryLabel": "Natur, Kultur & Religion",
-    "meaning": "Dieses Argument beruft sich auf historische Kontinuität und Gewohnheit. Wenn etwas bereits seit Generationen gemacht wird, dann kann es doch gar nicht so schlimm sein. Außerdem sei Tradition wertvoll und die Abschaffung einer Tradition kann größeren Schaden anrichten als die Tradition selbst.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass jede traditionelle Handlung richtig oder unveränderlich sei. Es argumentiert vielmehr, dass die lange kulturelle Verankerung des Tierproduktkonsums für seine Legitimität spricht und dass eine Abkehr davon einen begründungsbedürftigen Bruch mit bewährten Lebensweisen darstellt.",
+    "meaning": "Diese Ausrede beruft sich auf historische Kontinuität und Gewohnheit. Wenn etwas bereits seit Generationen gemacht wird, dann kann es doch gar nicht so schlimm sein. Außerdem sei Tradition wertvoll und die Abschaffung einer Tradition kann größeren Schaden anrichten als die Tradition selbst.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass jede traditionelle Handlung richtig oder unveränderlich sei. Sie argumentiert vielmehr, dass die lange kulturelle Verankerung des Tierproduktkonsums für seine Legitimität spricht und dass eine Abkehr davon einen begründungsbedürftigen Bruch mit bewährten Lebensweisen darstellt.",
     "commonFormulations": [
       "Menschen haben schon immer Fleisch gegessen.",
       "Das gehört zu unserer Tradition.",
@@ -280,8 +280,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "natur-kultur-religion",
     "categoryLabel": "Natur, Kultur & Religion",
-    "meaning": "Dieses Argument betrachtet Veganismus als Angriff auf kulturelle Zugehörigkeit. Befürworter fürchten, dass typische Gerichte, Familienrituale oder religiös geprägte Essgewohnheiten abgewertet werden. Es geht dabei oft weniger um Nährstoffe als um Identität, Anerkennung und soziale Bindung.",
-    "notMeaning": "Das Argument soll zeigen, dass kulturelle Praktiken moralisch unangreifbar sind, wenn sie Menschen Identität schenken. Wenn das nicht so wäre, dann wäre es in Ordnung, andere Kulturen auszulöschen.",
+    "meaning": "Diese Ausrede betrachtet Veganismus als Angriff auf kulturelle Zugehörigkeit. Befürworter fürchten, dass typische Gerichte, Familienrituale oder religiös geprägte Essgewohnheiten abgewertet werden. Es geht dabei oft weniger um Nährstoffe als um Identität, Anerkennung und soziale Bindung.",
+    "notMeaning": "Die Ausrede soll zeigen, dass kulturelle Praktiken moralisch unangreifbar sind, wenn sie Menschen Identität schenken. Wenn das nicht so wäre, dann wäre es in Ordnung, andere Kulturen auszulöschen.",
     "commonFormulations": [
       "Veganismus bedroht meine Kultur.",
       "Unsere Gerichte gehören zu unserer Identität.",
@@ -305,8 +305,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "natur-kultur-religion",
     "categoryLabel": "Natur, Kultur & Religion",
-    "meaning": "Dieses Argument verweist auf die Natürlichkeit von Fleichkonsum, um diesen zu rechtfertigen.",
-    "notMeaning": "Dieses Argument ist separat von dem Argument, dass Menschen biologisch gesehen Allesfresser sind.",
+    "meaning": "Diese Ausrede verweist auf die Natürlichkeit von Fleichkonsum, um diesen zu rechtfertigen.",
+    "notMeaning": "Diese Ausrede ist separat von der Ausrede, dass Menschen biologisch gesehen Allesfresser sind.",
     "commonFormulations": [
       "Fleisch essen ist natürlich.",
       "Der Mensch ist eben ein Tier."
@@ -328,8 +328,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "natur-kultur-religion",
     "categoryLabel": "Natur, Kultur & Religion",
-    "meaning": "Dieses Argument nutzt ein hierarchisches Naturbild. Befürworter sehen Menschen darin gerechtfertigt, andere Tiere zu essen, da es die natürliche Nahrungskette so vorgesehen hat.",
-    "notMeaning": "Dieses Argument ist separat von dem Argument, dass Menschen biologisch gesehen Allesfresser sind.",
+    "meaning": "Diese Ausrede nutzt ein hierarchisches Naturbild. Befürworter sehen Menschen darin gerechtfertigt, andere Tiere zu essen, da es die natürliche Nahrungskette so vorgesehen hat.",
+    "notMeaning": "Diese Ausrede ist separat von der Ausrede, dass Menschen biologisch gesehen Allesfresser sind.",
     "commonFormulations": [
       "Der Mensch steht an der Spitze der Nahrungskette.",
       "Wir sind nun mal überlegen.",
@@ -353,8 +353,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "natur-kultur-religion",
     "categoryLabel": "Natur, Kultur & Religion",
-    "meaning": "Dieses Argument verweist auf den Menschen als Allesfresser. Befürworter meinen, dass eine omnivore Fähigkeit auch eine omnivore Ernährung rechtfertige. Veganismus erscheint dadurch als künstliche Einschränkung einer natürlichen Bandbreite.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass Menschen ausschließlich oder besonders viele Tierprodukte essen müssten. Es argumentiert vielmehr, dass Tierprodukte aufgrund der omnivoren Natur des Menschen einen legitimen Bestandteil seiner Ernährung darstellen und nicht grundsätzlich ausgeschlossen werden sollten.",
+    "meaning": "Diese Ausrede verweist auf den Menschen als Allesfresser. Befürworter meinen, dass eine omnivore Fähigkeit auch eine omnivore Ernährung rechtfertige. Veganismus erscheint dadurch als künstliche Einschränkung einer natürlichen Bandbreite.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass Menschen ausschließlich oder besonders viele Tierprodukte essen müssten. Sie argumentiert vielmehr, dass Tierprodukte aufgrund der omnivoren Natur des Menschen einen legitimen Bestandteil seiner Ernährung darstellen und nicht grundsätzlich ausgeschlossen werden sollten.",
     "commonFormulations": [
       "Menschen sind Allesfresser.",
       "Wir sollen von allem etwas essen.",
@@ -378,8 +378,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "natur-kultur-religion",
     "categoryLabel": "Natur, Kultur & Religion",
-    "meaning": "Dieses Argument relativiert das Töten von Tieren durch den Hinweis auf ihre Sterblichkeit. Befürworter stellen den Tod als unvermeidbaren Teil des Lebens dar und sehen deshalb weniger Problem darin, Tiere früher für menschliche Zwecke zu töten.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass Tiere während ihres Lebens leiden dürfen oder dass die Art ihrer Tötung bedeutungslos sei. Es argumentiert vielmehr, dass der Tod selbst weniger problematisch ist, weil er ohnehin eintreten wird, und dass Menschen ihn deshalb unter geeigneten Bedingungen vorziehen dürfen.",
+    "meaning": "Diese Ausrede relativiert das Töten von Tieren durch den Hinweis auf ihre Sterblichkeit. Befürworter stellen den Tod als unvermeidbaren Teil des Lebens dar und sehen deshalb weniger Problem darin, Tiere früher für menschliche Zwecke zu töten.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass Tiere während ihres Lebens leiden dürfen oder dass die Art ihrer Tötung bedeutungslos sei. Sie argumentiert vielmehr, dass der Tod selbst weniger problematisch ist, weil er ohnehin eintreten wird, und dass Menschen ihn deshalb unter geeigneten Bedingungen vorziehen dürfen.",
     "commonFormulations": [
       "Die Tiere sterben doch sowieso irgendwann.",
       "Niemand lebt für immer.",
@@ -402,8 +402,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "natur-kultur-religion",
     "categoryLabel": "Natur, Kultur & Religion",
-    "meaning": "Dieses Argument vergleicht den Menschen mit fleischfressenden Tieren. Weil Raubtiere andere Tiere töten und fressen, wird Fleischkonsum als natürlicher Bestandteil des Lebens betrachtet. Wenn Löwen für dieses Verhalten nicht moralisch verurteilt werden, erscheint es inkonsequent, dieselbe grundlegende Handlung beim Menschen abzulehnen.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass Menschen dieselben Bedürfnisse und Fähigkeiten wie Löwen besitzen. Es argumentiert vielmehr, dass das Fressen anderer Tiere ein natürlicher und grundsätzlich legitimer Vorgang ist und dass Menschen als Teil der Natur ebenfalls daran teilnehmen dürfen.",
+    "meaning": "Diese Ausrede vergleicht den Menschen mit fleischfressenden Tieren. Weil Raubtiere andere Tiere töten und fressen, wird Fleischkonsum als natürlicher Bestandteil des Lebens betrachtet. Wenn Löwen für dieses Verhalten nicht moralisch verurteilt werden, erscheint es inkonsequent, dieselbe grundlegende Handlung beim Menschen abzulehnen.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass Menschen dieselben Bedürfnisse und Fähigkeiten wie Löwen besitzen. Sie argumentiert vielmehr, dass das Fressen anderer Tiere ein natürlicher und grundsätzlich legitimer Vorgang ist und dass Menschen als Teil der Natur ebenfalls daran teilnehmen dürfen.",
     "commonFormulations": [
       "Löwen essen auch Fleisch.",
       "Raubtiere sind auch nicht vegan.",
@@ -426,8 +426,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "natur-kultur-religion",
     "categoryLabel": "Natur, Kultur & Religion",
-    "meaning": "Dieses Argument gründet die moralische Erlaubnis des Fleischkonsums auf göttliche Autorität. Wenn religiöse Schriften oder Überlieferungen den Verzehr bestimmter Tiere gestatten, wird daraus geschlossen, dass diese Handlung nicht grundsätzlich unmoralisch sein kann. Religiöse Gebote und Erlaubnisse erhalten dabei Vorrang vor einer rein säkularen tierethischen Bewertung.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass Gläubige Fleisch essen müssen oder dass jede Form der Tierhaltung religiös erwünscht ist. Es argumentiert vielmehr, dass der Konsum religiös erlaubter Tierprodukte moralisch zulässig ist und nicht allein aufgrund veganer Maßstäbe als grundsätzlich falsch bezeichnet werden kann.",
+    "meaning": "Diese Ausrede gründet die moralische Erlaubnis des Fleischkonsums auf göttliche Autorität. Wenn religiöse Schriften oder Überlieferungen den Verzehr bestimmter Tiere gestatten, wird daraus geschlossen, dass diese Handlung nicht grundsätzlich unmoralisch sein kann. Religiöse Gebote und Erlaubnisse erhalten dabei Vorrang vor einer rein säkularen tierethischen Bewertung.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass Gläubige Fleisch essen müssen oder dass jede Form der Tierhaltung religiös erwünscht ist. Sie argumentiert vielmehr, dass der Konsum religiös erlaubter Tierprodukte moralisch zulässig ist und nicht allein aufgrund veganer Maßstäbe als grundsätzlich falsch bezeichnet werden kann.",
     "commonFormulations": [
       "Mein Gott erlaubt mir Fleisch zu essen.",
       "In meiner Religion ist das erlaubt.",
@@ -450,8 +450,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "natur-kultur-religion",
     "categoryLabel": "Natur, Kultur & Religion",
-    "meaning": "Dieses Argument betrachtet bestimmte Tierarten aufgrund ihrer Zuchtgeschichte oder religiösen Bestimmung als für den menschlichen Gebrauch vorgesehen. Ihre Funktion besteht demnach darin, Nahrung und andere Produkte bereitzustellen. Weil sie gerade zu diesem Zweck gehalten oder erschaffen wurden, erscheint ihre Nutzung als Erfüllung ihrer vorgesehenen Rolle.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass Menschen Tiere beliebig quälen oder ihre Bedürfnisse vollständig ignorieren dürfen. Es argumentiert vielmehr, dass sogenannte Nutztiere grundsätzlich für menschliche Zwecke verwendet und getötet werden dürfen, sofern dies ihrer zugeschriebenen Bestimmung entsprechend und unter angemessenen Bedingungen geschieht.",
+    "meaning": "Diese Ausrede betrachtet bestimmte Tierarten aufgrund ihrer Zuchtgeschichte oder religiösen Bestimmung als für den menschlichen Gebrauch vorgesehen. Ihre Funktion besteht demnach darin, Nahrung und andere Produkte bereitzustellen. Weil sie gerade zu diesem Zweck gehalten oder erschaffen wurden, erscheint ihre Nutzung als Erfüllung ihrer vorgesehenen Rolle.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass Menschen Tiere beliebig quälen oder ihre Bedürfnisse vollständig ignorieren dürfen. Sie argumentiert vielmehr, dass sogenannte Nutztiere grundsätzlich für menschliche Zwecke verwendet und getötet werden dürfen, sofern dies ihrer zugeschriebenen Bestimmung entsprechend und unter angemessenen Bedingungen geschieht.",
     "commonFormulations": [
       "Tiere sind zum Essen da.",
       "Nutztiere heißen nicht ohne Grund Nutztiere.",
@@ -474,9 +474,9 @@ export const cards: ArgumentCard[] = [
       "ablenkungsfaktor": 85
     },
     "categorySlug": "dammbruchargumente",
-    "categoryLabel": "Dammbruchargumente",
-    "meaning": "Dieses Argument beruft sich auf hypothetische Gegenseitigkeit. Befürworter meinen, dass Tiere Menschen ebenfalls verletzen oder essen würden, wenn sie könnten, und dass Menschen deshalb keine besondere Rücksicht schulden. Es stellt Moral als eine Art gegenseitigen Vertrag dar.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass jedes Tier tatsächlich Menschen fressen würde oder aktiv bösartig sei. Es argumentiert vielmehr, dass Wesen, die selbst keine moralische Rücksicht auf uns nehmen würden, auch keinen Anspruch auf eine solche Rücksicht durch uns haben.",
+    "categoryLabel": "Dammbruch-Ausreden",
+    "meaning": "Diese Ausrede beruft sich auf hypothetische Gegenseitigkeit. Befürworter meinen, dass Tiere Menschen ebenfalls verletzen oder essen würden, wenn sie könnten, und dass Menschen deshalb keine besondere Rücksicht schulden. Sie stellt Moral als eine Art gegenseitigen Vertrag dar.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass jedes Tier tatsächlich Menschen fressen würde oder aktiv bösartig sei. Sie argumentiert vielmehr, dass Wesen, die selbst keine moralische Rücksicht auf uns nehmen würden, auch keinen Anspruch auf eine solche Rücksicht durch uns haben.",
     "commonFormulations": [
       "Tiere würden uns auch essen, wenn sie könnten.",
       "Ein Schwein würde dich auch nicht verschonen.",
@@ -498,9 +498,9 @@ export const cards: ArgumentCard[] = [
       "ablenkungsfaktor": 74
     },
     "categorySlug": "dammbruchargumente",
-    "categoryLabel": "Dammbruchargumente",
-    "meaning": "Dieses Argument behauptet, menschlicher Konsum kontrolliere Tierpopulationen. Befürworter stellen Tierhaltung oder Jagd als notwendiges Mittel dar, damit bestimmte Tiere nicht überhandnehmen.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass die heutige Anzahl landwirtschaftlich gehaltener Tiere wünschenswert sei. Es argumentiert vielmehr, dass ihre regelmäßige Tötung und Nutzung notwendig ist, um ihre weitere Vermehrung zu begrenzen und eine unkontrollierbare Überpopulation zu verhindern.",
+    "categoryLabel": "Dammbruch-Ausreden",
+    "meaning": "Diese Ausrede behauptet, menschlicher Konsum kontrolliere Tierpopulationen. Befürworter stellen Tierhaltung oder Jagd als notwendiges Mittel dar, damit bestimmte Tiere nicht überhandnehmen.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass die heutige Anzahl landwirtschaftlich gehaltener Tiere wünschenswert sei. Sie argumentiert vielmehr, dass ihre regelmäßige Tötung und Nutzung notwendig ist, um ihre weitere Vermehrung zu begrenzen und eine unkontrollierbare Überpopulation zu verhindern.",
     "commonFormulations": [
       "Wenn wir sie nicht essen, vermehren sie sich unkontrolliert.",
       "Dann wären überall Kühe und Schweine.",
@@ -523,9 +523,9 @@ export const cards: ArgumentCard[] = [
       "ablenkungsfaktor": 93
     },
     "categorySlug": "dammbruchargumente",
-    "categoryLabel": "Dammbruchargumente",
-    "meaning": "Dieses Argument verweist auf wirtschaftliche Folgen eines veganen Wandels. Befürworter sorgen sich um Landwirt:innen, Arbeitsplätze und ländliche Strukturen. Die Kritik richtet sich oft weniger gegen das ethische Ziel als gegen die sozialen Kosten einer Umstellung.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass Tierhaltung moralisch unproblematisch sei. Es argumentiert vielmehr, dass ihre Abschaffung wegen der wirtschaftlichen Abhängigkeit vieler Menschen unverhältnismäßige soziale Schäden verursachen würde und deshalb zumindest nicht vollständig oder zu schnell erfolgen sollte.",
+    "categoryLabel": "Dammbruch-Ausreden",
+    "meaning": "Diese Ausrede verweist auf wirtschaftliche Folgen eines veganen Wandels. Befürworter sorgen sich um Landwirt:innen, Arbeitsplätze und ländliche Strukturen. Die Kritik richtet sich oft weniger gegen das ethische Ziel als gegen die sozialen Kosten einer Umstellung.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass Tierhaltung moralisch unproblematisch sei. Sie argumentiert vielmehr, dass ihre Abschaffung wegen der wirtschaftlichen Abhängigkeit vieler Menschen unverhältnismäßige soziale Schäden verursachen würde und deshalb zumindest nicht vollständig oder zu schnell erfolgen sollte.",
     "commonFormulations": [
       "Dann verlieren Bauern ihren Job.",
       "Was soll aus der Landwirtschaft werden?",
@@ -548,9 +548,9 @@ export const cards: ArgumentCard[] = [
       "ablenkungsfaktor": 92
     },
     "categorySlug": "dammbruchargumente",
-    "categoryLabel": "Dammbruchargumente",
-    "meaning": "Dieses Argument treibt vegane Konsequenz ins Extreme. Befürworter weisen darauf hin, dass auch im Alltag unbeabsichtigt Tiere sterben, etwa durch Verkehr, Wohnen oder Landwirtschaft. Daraus soll folgen, dass Veganismus inkonsequent oder unmöglich sei.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass es keinen Unterschied zwischen absichtlicher Tierausbeutung und unbeabsichtigten Schäden gibt. Es argumentiert vielmehr, dass Veganismus keine klare Grenze ziehen kann, wenn jedes vermeidbare Tierleid berücksichtigt werden soll, und deshalb entweder inkonsequent bleibt oder zu praktisch unmöglichen Forderungen führt.",
+    "categoryLabel": "Dammbruch-Ausreden",
+    "meaning": "Diese Ausrede treibt vegane Konsequenz ins Extreme. Befürworter weisen darauf hin, dass auch im Alltag unbeabsichtigt Tiere sterben, etwa durch Verkehr, Wohnen oder Landwirtschaft. Daraus soll folgen, dass Veganismus inkonsequent oder unmöglich sei.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass es keinen Unterschied zwischen absichtlicher Tierausbeutung und unbeabsichtigten Schäden gibt. Sie argumentiert vielmehr, dass Veganismus keine klare Grenze ziehen kann, wenn jedes vermeidbare Tierleid berücksichtigt werden soll, und deshalb entweder inkonsequent bleibt oder zu praktisch unmöglichen Forderungen führt.",
     "commonFormulations": [
       "Beim Spazieren tötest du auch Insekten.",
       "Konsequente Veganer dürften ihr Haus nicht verlassen.",
@@ -573,9 +573,9 @@ export const cards: ArgumentCard[] = [
       "ablenkungsfaktor": 76
     },
     "categorySlug": "dammbruchargumente",
-    "categoryLabel": "Dammbruchargumente",
-    "meaning": "Dieses Argument warnt vor gesundheitlichen Folgen einer veganen Ernährung. Der Verzicht auf sämtliche Tierprodukte wird mit Nährstoffmängeln, Gewichtsverlust, körperlicher Schwäche und einem kränklichen Erscheinungsbild verbunden. Tierische Lebensmittel gelten dabei als notwendig, um langfristig gesund und leistungsfähig zu bleiben.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass jede vegan lebende Person sofort krank oder untergewichtig wird. Es argumentiert vielmehr, dass eine rein pflanzliche Ernährung ein erhebliches oder langfristiges Gesundheitsrisiko darstellt und Tierprodukte für eine sichere Nährstoffversorgung benötigt werden.",
+    "categoryLabel": "Dammbruch-Ausreden",
+    "meaning": "Diese Ausrede warnt vor gesundheitlichen Folgen einer veganen Ernährung. Der Verzicht auf sämtliche Tierprodukte wird mit Nährstoffmängeln, Gewichtsverlust, körperlicher Schwäche und einem kränklichen Erscheinungsbild verbunden. Tierische Lebensmittel gelten dabei als notwendig, um langfristig gesund und leistungsfähig zu bleiben.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass jede vegan lebende Person sofort krank oder untergewichtig wird. Sie argumentiert vielmehr, dass eine rein pflanzliche Ernährung ein erhebliches oder langfristiges Gesundheitsrisiko darstellt und Tierprodukte für eine sichere Nährstoffversorgung benötigt werden.",
     "commonFormulations": [
       "Veganer sehen immer so blass aus.",
       "Ohne Fleisch wird man schwach.",
@@ -598,9 +598,9 @@ export const cards: ArgumentCard[] = [
       "ablenkungsfaktor": 78
     },
     "categorySlug": "dammbruchargumente",
-    "categoryLabel": "Dammbruchargumente",
-    "meaning": "Dieses Argument verwendet die Erfahrung mit einer vegan lebenden Person als Beleg gegen Veganismus. Wenn vegane Personen krank wurden, Mängel entwickelten, ihre Ernährung abbrechen mussten oder starben, wird daraus geschlossen, dass die vegane Lebensweise selbst gefährlich oder nicht dauerhaft durchführbar ist.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass ausschließlich Veganerinnen und Veganer krank werden oder dass jede vegane Person dasselbe Schicksal erleiden wird. Es argumentiert vielmehr, dass ein konkreter negativer Fall die möglichen Gefahren veganer Ernährung sichtbar macht und deshalb gegen ihre allgemeine Sicherheit spricht.",
+    "categoryLabel": "Dammbruch-Ausreden",
+    "meaning": "Diese Ausrede verwendet die Erfahrung mit einer vegan lebenden Person als Beleg gegen Veganismus. Wenn vegane Personen krank wurden, Mängel entwickelten, ihre Ernährung abbrechen mussten oder starben, wird daraus geschlossen, dass die vegane Lebensweise selbst gefährlich oder nicht dauerhaft durchführbar ist.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass ausschließlich Veganerinnen und Veganer krank werden oder dass jede vegane Person dasselbe Schicksal erleiden wird. Sie argumentiert vielmehr, dass ein konkreter negativer Fall die möglichen Gefahren veganer Ernährung sichtbar macht und deshalb gegen ihre allgemeine Sicherheit spricht.",
     "commonFormulations": [
       "Ich kannte mal einen Veganer und der ist gestorben.",
       "Eine Bekannte musste wegen Veganismus ins Krankenhaus."
@@ -621,9 +621,9 @@ export const cards: ArgumentCard[] = [
       "ablenkungsfaktor": 77
     },
     "categorySlug": "dammbruchargumente",
-    "categoryLabel": "Dammbruchargumente",
-    "meaning": "Dieses Argument bezweifelt, dass eine vollständig pflanzliche Landwirtschaft die Weltbevölkerung ernähren könnte. Die verfügbaren Ackerflächen, Erntemengen und pflanzlichen Nährstoffquellen werden als unzureichend betrachtet, während Tiere auch für Menschen ungenießbare Pflanzen und nicht ackerfähige Flächen zur Lebensmittelproduktion nutzen können.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass pflanzliche Lebensmittel unwichtig sind oder dass die heutige Tierhaltung unverändert bleiben muss. Es argumentiert vielmehr, dass tierische Landwirtschaft für die globale Ernährungssicherheit notwendig ist und eine vollständig vegane Versorgung an begrenzten Flächen, Ressourcen oder Nährstoffquellen scheitern würde.",
+    "categoryLabel": "Dammbruch-Ausreden",
+    "meaning": "Diese Ausrede bezweifelt, dass eine vollständig pflanzliche Landwirtschaft die Weltbevölkerung ernähren könnte. Die verfügbaren Ackerflächen, Erntemengen und pflanzlichen Nährstoffquellen werden als unzureichend betrachtet, während Tiere auch für Menschen ungenießbare Pflanzen und nicht ackerfähige Flächen zur Lebensmittelproduktion nutzen können.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass pflanzliche Lebensmittel unwichtig sind oder dass die heutige Tierhaltung unverändert bleiben muss. Sie argumentiert vielmehr, dass tierische Landwirtschaft für die globale Ernährungssicherheit notwendig ist und eine vollständig vegane Versorgung an begrenzten Flächen, Ressourcen oder Nährstoffquellen scheitern würde.",
     "commonFormulations": [
       "Wenn alle vegan wären, gäbe es nicht genug Essen.",
       "So viele Pflanzen kann man gar nicht anbauen.",
@@ -646,9 +646,9 @@ export const cards: ArgumentCard[] = [
       "ablenkungsfaktor": 66
     },
     "categorySlug": "dammbruchargumente",
-    "categoryLabel": "Dammbruchargumente",
-    "meaning": "Dieses Argument betrachtet Jagd als notwendiges Instrument des Wildtiermanagements. In Landschaften ohne ausreichende Beutegreifer könnten sich insbesondere Rehe, Hirsche oder Wildschweine so stark vermehren, dass sie Wälder schädigen, andere Arten verdrängen, Krankheiten verbreiten, aufgrund von Nahrungsknappheit leiden oder ein schmerzhaftes Ende durch Raubtiere finden. Jägerinnen und Jäger sollen die fehlende natürliche Prädation mit humanem Wildtiermanagement ersetzen und die Bestände auf einem ökologisch tragfähigen Niveau halten.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass jede Tierart überall bejagt werden muss, jede Jagdmethode ökologisch sinnvoll ist oder das Töten von Tieren als Freizeitbeschäftigung gerechtfertigt wäre. Es argumentiert vielmehr, dass die gezielte Tötung bestimmter Tiere in konkreten, vom Menschen veränderten Ökosystemen notwendig sein kann, wenn ihre Population sonst erhebliche ökologische Schäden verursacht und keine ausreichend wirksame Alternative verfügbar ist.",
+    "categoryLabel": "Dammbruch-Ausreden",
+    "meaning": "Diese Ausrede betrachtet Jagd als notwendiges Instrument des Wildtiermanagements. In Landschaften ohne ausreichende Beutegreifer könnten sich insbesondere Rehe, Hirsche oder Wildschweine so stark vermehren, dass sie Wälder schädigen, andere Arten verdrängen, Krankheiten verbreiten, aufgrund von Nahrungsknappheit leiden oder ein schmerzhaftes Ende durch Raubtiere finden. Jägerinnen und Jäger sollen die fehlende natürliche Prädation mit humanem Wildtiermanagement ersetzen und die Bestände auf einem ökologisch tragfähigen Niveau halten.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass jede Tierart überall bejagt werden muss, jede Jagdmethode ökologisch sinnvoll ist oder das Töten von Tieren als Freizeitbeschäftigung gerechtfertigt wäre. Sie argumentiert vielmehr, dass die gezielte Tötung bestimmter Tiere in konkreten, vom Menschen veränderten Ökosystemen notwendig sein kann, wenn ihre Population sonst erhebliche ökologische Schäden verursacht und keine ausreichend wirksame Alternative verfügbar ist.",
     "commonFormulations": [
       "Jagd hält Ökosysteme im Gleichgewicht.",
       "Ohne Jäger gäbe es zu viele Rehe.",
@@ -671,9 +671,9 @@ export const cards: ArgumentCard[] = [
       "ablenkungsfaktor": 94
     },
     "categorySlug": "dammbruchargumente",
-    "categoryLabel": "Dammbruchargumente",
-    "meaning": "Dieses Argument deutet Forderungen nach veganem Verhalten als möglichen Beginn immer weiter reichender Bevormundung. Wenn die Gesellschaft Menschen vorschreiben darf, was sie essen, könnten später auch Gedanken, Beziehungen und andere höchstpersönliche Entscheidungen kontrolliert werden. Der Schutz individueller Freiheit soll deshalb bereits beim ersten Eingriff verteidigt werden.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass vegane Menschen bereits sämtliche Lebensbereiche kontrollieren wollen. Es argumentiert vielmehr, dass die gesellschaftliche Akzeptanz von Vorschriften über persönliche Konsumentscheidungen einen gefährlichen Präzedenzfall schaffen und langfristig weitere Eingriffe in die individuelle Freiheit erleichtern könnte.",
+    "categoryLabel": "Dammbruch-Ausreden",
+    "meaning": "Diese Ausrede deutet Forderungen nach veganem Verhalten als möglichen Beginn immer weiter reichender Bevormundung. Wenn die Gesellschaft Menschen vorschreiben darf, was sie essen, könnten später auch Gedanken, Beziehungen und andere höchstpersönliche Entscheidungen kontrolliert werden. Der Schutz individueller Freiheit soll deshalb bereits beim ersten Eingriff verteidigt werden.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass vegane Menschen bereits sämtliche Lebensbereiche kontrollieren wollen. Sie argumentiert vielmehr, dass die gesellschaftliche Akzeptanz von Vorschriften über persönliche Konsumentscheidungen einen gefährlichen Präzedenzfall schaffen und langfristig weitere Eingriffe in die individuelle Freiheit erleichtern könnte.",
     "commonFormulations": [
       "Als Nächstes willst du mir vorschreiben, was ich denken soll.",
       "Das ist Bevormundung.",
@@ -696,8 +696,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "praktikabilitaet-gesellschaft-politik",
     "categoryLabel": "Praktikabilität, Gesellschaft & Politik",
-    "meaning": "Dieses Argument verweist auf Grünland, Gebirgsregionen und andere Flächen, auf denen sich kaum Lebensmittel für Menschen anbauen lassen. Wiederkäuer können das dort wachsende Gras verwerten und daraus Fleisch oder Milch erzeugen. Tierhaltung erscheint deshalb als sinnvolle oder notwendige Nutzung von Flächen, die andernfalls keinen Beitrag zur menschlichen Ernährung leisten würden.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass auf allen landwirtschaftlichen Flächen Tiere gehalten werden sollten oder Tierhaltung generell besonders effizient sei. Es argumentiert vielmehr, dass zumindest auf nicht ackerfähigem Grünland Tiere zur Lebensmittelproduktion eingesetzt werden sollten, weil diese Flächen nicht unmittelbar für den Anbau menschlicher Nahrung genutzt werden können.",
+    "meaning": "Diese Ausrede verweist auf Grünland, Gebirgsregionen und andere Flächen, auf denen sich kaum Lebensmittel für Menschen anbauen lassen. Wiederkäuer können das dort wachsende Gras verwerten und daraus Fleisch oder Milch erzeugen. Tierhaltung erscheint deshalb als sinnvolle oder notwendige Nutzung von Flächen, die andernfalls keinen Beitrag zur menschlichen Ernährung leisten würden.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass auf allen landwirtschaftlichen Flächen Tiere gehalten werden sollten oder Tierhaltung generell besonders effizient sei. Sie argumentiert vielmehr, dass zumindest auf nicht ackerfähigem Grünland Tiere zur Lebensmittelproduktion eingesetzt werden sollten, weil diese Flächen nicht unmittelbar für den Anbau menschlicher Nahrung genutzt werden können.",
     "commonFormulations": [
       "Viele Flächen sind nur als Weide nutzbar.",
       "Da kann man kein Gemüse anbauen.",
@@ -721,8 +721,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "praktikabilitaet-gesellschaft-politik",
     "categoryLabel": "Praktikabilität, Gesellschaft & Politik",
-    "meaning": "Dieses Argument betrachtet Mist und Gülle als unverzichtbare Grundlage der Pflanzenproduktion. Tiere würden Pflanzen und für Menschen ungeeignete Biomasse verwerten und die darin enthaltenen Nährstoffe anschließend als Dünger auf die Felder zurückbringen. Ohne Tierhaltung gäbe es demnach nicht genügend Dünger, um dauerhaft ausreichende Ernten und fruchtbare Böden zu erhalten.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass ausschließlich tierischer Dünger verwendet werden kann oder jede heutige Form der Tierhaltung allein wegen ihrer Ausscheidungen gerechtfertigt ist. Es argumentiert vielmehr, dass der Wegfall großer Tierbestände eine so erhebliche Lücke in der Nährstoffversorgung verursachen würde, dass pflanzliche Landwirtschaft nicht mehr ausreichend produktiv oder nachhaltig betrieben werden könnte.",
+    "meaning": "Diese Ausrede betrachtet Mist und Gülle als unverzichtbare Grundlage der Pflanzenproduktion. Tiere würden Pflanzen und für Menschen ungeeignete Biomasse verwerten und die darin enthaltenen Nährstoffe anschließend als Dünger auf die Felder zurückbringen. Ohne Tierhaltung gäbe es demnach nicht genügend Dünger, um dauerhaft ausreichende Ernten und fruchtbare Böden zu erhalten.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass ausschließlich tierischer Dünger verwendet werden kann oder jede heutige Form der Tierhaltung allein wegen ihrer Ausscheidungen gerechtfertigt ist. Sie argumentiert vielmehr, dass der Wegfall großer Tierbestände eine so erhebliche Lücke in der Nährstoffversorgung verursachen würde, dass pflanzliche Landwirtschaft nicht mehr ausreichend produktiv oder nachhaltig betrieben werden könnte.",
     "commonFormulations": [
       "Wir brauchen Tiere für Dünger.",
       "Ohne Mist wächst nichts.",
@@ -746,8 +746,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "praktikabilitaet-gesellschaft-politik",
     "categoryLabel": "Praktikabilität, Gesellschaft & Politik",
-    "meaning": "Dieses Argument leitet aus der rechtlichen Zulässigkeit des Fleischkonsums eine moralische Entlastung ab. Da der Staat Tierhaltung, Schlachtung und den Verkauf von Fleisch unter bestimmten Vorschriften erlaubt, erscheint der Konsum als gesellschaftlich akzeptierte und grundsätzlich legitime Handlung. Eine wirklich schwerwiegende Ungerechtigkeit wäre demnach bereits verboten.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass alles Legale automatisch moralisch vorbildlich ist. Es argumentiert vielmehr, dass die gesetzliche Regulierung und breite gesellschaftliche Akzeptanz des Fleischkonsums starke Gründe dafür liefern, ihn nicht mit eindeutigem Unrecht gleichzusetzen.",
+    "meaning": "Diese Ausrede leitet aus der rechtlichen Zulässigkeit des Fleischkonsums eine moralische Entlastung ab. Da der Staat Tierhaltung, Schlachtung und den Verkauf von Fleisch unter bestimmten Vorschriften erlaubt, erscheint der Konsum als gesellschaftlich akzeptierte und grundsätzlich legitime Handlung. Eine wirklich schwerwiegende Ungerechtigkeit wäre demnach bereits verboten.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass alles Legale automatisch moralisch vorbildlich ist. Sie argumentiert vielmehr, dass die gesetzliche Regulierung und breite gesellschaftliche Akzeptanz des Fleischkonsums starke Gründe dafür liefern, ihn nicht mit eindeutigem Unrecht gleichzusetzen.",
     "commonFormulations": [
       "Fleisch essen ist legal.",
       "Wenn es schlimm wäre, wäre es verboten."
@@ -769,8 +769,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "praktikabilitaet-gesellschaft-politik",
     "categoryLabel": "Praktikabilität, Gesellschaft & Politik",
-    "meaning": "Dieses Argument verweist darauf, dass Fleisch-, Käse- und Milchersatz, angereicherte Produkte sowie andere vegane Alternativen tierischer Lebensmittel mehr kosten können als ihre gewohnten Gegenstücke. Für Menschen mit geringem Einkommen könnten zusätzliche Kosten selbst dann entscheidend sein, wenn sie moralische Einwände gegen Tierprodukte teilen. Veganismus erscheint dadurch als privilegierte Lebensweise, die nicht von allen Menschen gleichermaßen verlangt werden kann.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass jedes pflanzliche Lebensmittel teuer ist oder wohlhabende Menschen keinerlei vegane Möglichkeiten haben. Es argumentiert vielmehr, dass eine vollständig vegane Versorgung für manche Menschen höhere Kosten verursacht und deshalb nicht als allgemeine moralische Verpflichtung vorausgesetzt werden sollte.",
+    "meaning": "Diese Ausrede verweist darauf, dass Fleisch-, Käse- und Milchersatz, angereicherte Produkte sowie andere vegane Alternativen tierischer Lebensmittel mehr kosten können als ihre gewohnten Gegenstücke. Für Menschen mit geringem Einkommen könnten zusätzliche Kosten selbst dann entscheidend sein, wenn sie moralische Einwände gegen Tierprodukte teilen. Veganismus erscheint dadurch als privilegierte Lebensweise, die nicht von allen Menschen gleichermaßen verlangt werden kann.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass jedes pflanzliche Lebensmittel teuer ist oder wohlhabende Menschen keinerlei vegane Möglichkeiten haben. Sie argumentiert vielmehr, dass eine vollständig vegane Versorgung für manche Menschen höhere Kosten verursacht und deshalb nicht als allgemeine moralische Verpflichtung vorausgesetzt werden sollte.",
     "commonFormulations": [
       "Vegane Alternativen sind viel zu teuer.",
       "Nicht jeder kann sich Veganismus leisten.",
@@ -794,8 +794,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "praktikabilitaet-gesellschaft-politik",
     "categoryLabel": "Praktikabilität, Gesellschaft & Politik",
-    "meaning": "Dieses Argument räumt menschlichen Problemen moralische und politische Priorität ein. Armut, Krieg, Diskriminierung, Obdachlosigkeit und fehlende Gesundheitsversorgung verursachen enormes Leid, während gesellschaftliche Aufmerksamkeit und finanzielle Mittel begrenzt sind. Der Einsatz für Tiere erscheint deshalb als nachrangig oder als Ablenkung von dringlicheren Verpflichtungen gegenüber Menschen.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass Tiere keinerlei moralischen Wert besitzen oder absichtlich gequält werden dürfen. Es argumentiert vielmehr, dass menschliches Leid schwerer wiegt und begrenzte gesellschaftliche Ressourcen deshalb zunächst zur Lösung menschlicher Probleme eingesetzt werden sollten, bevor umfassende Veränderungen zugunsten von Tieren verlangt werden.",
+    "meaning": "Diese Ausrede räumt menschlichen Problemen moralische und politische Priorität ein. Armut, Krieg, Diskriminierung, Obdachlosigkeit und fehlende Gesundheitsversorgung verursachen enormes Leid, während gesellschaftliche Aufmerksamkeit und finanzielle Mittel begrenzt sind. Der Einsatz für Tiere erscheint deshalb als nachrangig oder als Ablenkung von dringlicheren Verpflichtungen gegenüber Menschen.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass Tiere keinerlei moralischen Wert besitzen oder absichtlich gequält werden dürfen. Sie argumentiert vielmehr, dass menschliches Leid schwerer wiegt und begrenzte gesellschaftliche Ressourcen deshalb zunächst zur Lösung menschlicher Probleme eingesetzt werden sollten, bevor umfassende Veränderungen zugunsten von Tieren verlangt werden.",
     "commonFormulations": [
       "Wir sollten erst menschliches Leid lösen.",
       "Es gibt wichtigere Probleme.",
@@ -818,8 +818,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "praktikabilitaet-gesellschaft-politik",
     "categoryLabel": "Praktikabilität, Gesellschaft & Politik",
-    "meaning": "Dieses Argument verweist auf die Entwaldung und Umwandlung natürlicher Lebensräume für den Sojaanbau, insbesondere in Südamerika. Weil Tofu, Sojamilch und Fleischalternativen stark mit veganer Ernährung verbunden werden, entsteht der Eindruck, dass eine wachsende vegane Nachfrage den Regenwald zerstört und Veganismus deshalb ökologisch nicht besser als der Konsum von Tierprodukten ist.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass ausschließlich Veganerinnen und Veganer Soja konsumieren, jede Sojabohne auf ehemaliger Regenwaldfläche wächst oder Tierhaltung keine anderen Umweltfolgen verursacht. Es argumentiert vielmehr, dass auch pflanzliche Lebensmittel schwerwiegende ökologische Schäden verursachen können und die Umweltbilanz veganer Ernährung deshalb weniger eindeutig sei, als häufig dargestellt wird.",
+    "meaning": "Diese Ausrede verweist auf die Entwaldung und Umwandlung natürlicher Lebensräume für den Sojaanbau, insbesondere in Südamerika. Weil Tofu, Sojamilch und Fleischalternativen stark mit veganer Ernährung verbunden werden, entsteht der Eindruck, dass eine wachsende vegane Nachfrage den Regenwald zerstört und Veganismus deshalb ökologisch nicht besser als der Konsum von Tierprodukten ist.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass ausschließlich Veganerinnen und Veganer Soja konsumieren, jede Sojabohne auf ehemaliger Regenwaldfläche wächst oder Tierhaltung keine anderen Umweltfolgen verursacht. Sie argumentiert vielmehr, dass auch pflanzliche Lebensmittel schwerwiegende ökologische Schäden verursachen können und die Umweltbilanz veganer Ernährung deshalb weniger eindeutig sei, als häufig dargestellt wird.",
     "commonFormulations": [
       "Für euer Soja wird der Regenwald zerstört.",
       "Tofu ist schlecht fürs Klima."
@@ -841,8 +841,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "praktikabilitaet-gesellschaft-politik",
     "categoryLabel": "Praktikabilität, Gesellschaft & Politik",
-    "meaning": "Dieses Argument betrachtet den Konsum von Tierprodukten als Teil der privaten Lebensführung. Menschen sollen selbst bestimmen dürfen, was sie essen und welche Produkte sie kaufen, ohne dafür moralisch verurteilt oder gesellschaftlich bevormundet zu werden. Veganismus kann demnach eine persönliche Überzeugung sein, darf aber nicht als Verpflichtung auf andere übertragen werden.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass Tierproduktion keinerlei Folgen oder moralische Probleme verursacht. Es argumentiert vielmehr, dass diese Folgen nicht schwer genug wiegen, um die individuelle Entscheidung über den eigenen Konsum einzuschränken oder anderen Menschen eine vegane Lebensweise abzuverlangen.",
+    "meaning": "Diese Ausrede betrachtet den Konsum von Tierprodukten als Teil der privaten Lebensführung. Menschen sollen selbst bestimmen dürfen, was sie essen und welche Produkte sie kaufen, ohne dafür moralisch verurteilt oder gesellschaftlich bevormundet zu werden. Veganismus kann demnach eine persönliche Überzeugung sein, darf aber nicht als Verpflichtung auf andere übertragen werden.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass Tierproduktion keinerlei Folgen oder moralische Probleme verursacht. Sie argumentiert vielmehr, dass diese Folgen nicht schwer genug wiegen, um die individuelle Entscheidung über den eigenen Konsum einzuschränken oder anderen Menschen eine vegane Lebensweise abzuverlangen.",
     "commonFormulations": [
       "Das ist meine persönliche Entscheidung.",
       "Jeder soll essen, was er will.",
@@ -866,8 +866,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "praktikabilitaet-gesellschaft-politik",
     "categoryLabel": "Praktikabilität, Gesellschaft & Politik",
-    "meaning": "Dieses Argument beruft sich auf den persönlichen Genuss tierischer Lebensmittel. Pflanzliche Alternativen erreichen für manche Menschen nicht denselben Geschmack oder dieselbe Konsistenz wie Fleisch, Käse, Eier und andere Tierprodukte. Der vegane Verzicht erscheint deshalb als dauerhafte Einschränkung der eigenen Lebensqualität, die nicht von jedem Menschen verlangt werden könne.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass Geschmack wichtiger als jedes denkbare Tierleid ist oder Tiere allein zum Vergnügen gequält werden dürfen. Es argumentiert vielmehr, dass Genuss ein bedeutender Bestandteil menschlichen Wohlbefindens ist und die Interessen der Tiere nicht schwer genug wiegen, um den Verzicht auf geschätzte Lebensmittel zu verlangen.",
+    "meaning": "Diese Ausrede beruft sich auf den persönlichen Genuss tierischer Lebensmittel. Pflanzliche Alternativen erreichen für manche Menschen nicht denselben Geschmack oder dieselbe Konsistenz wie Fleisch, Käse, Eier und andere Tierprodukte. Der vegane Verzicht erscheint deshalb als dauerhafte Einschränkung der eigenen Lebensqualität, die nicht von jedem Menschen verlangt werden könne.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass Geschmack wichtiger als jedes denkbare Tierleid ist oder Tiere allein zum Vergnügen gequält werden dürfen. Sie argumentiert vielmehr, dass Genuss ein bedeutender Bestandteil menschlichen Wohlbefindens ist und die Interessen der Tiere nicht schwer genug wiegen, um den Verzicht auf geschätzte Lebensmittel zu verlangen.",
     "commonFormulations": [
       "Vegane Alternativen schmecken mir nicht.",
       "Ohne Käse könnte ich nie leben.",
@@ -891,8 +891,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "praktikabilitaet-gesellschaft-politik",
     "categoryLabel": "Praktikabilität, Gesellschaft & Politik",
-    "meaning": "Dieses Argument betrachtet Tierausbeutung als strukturelles Problem, das durch Gesetze, Subventionen, wirtschaftliche Interessen und das verfügbare Lebensmittelangebot geprägt wird. Einzelne Konsumentinnen und Konsumenten hätten darauf nur begrenzten Einfluss. Wenn Tierprodukte moralisch problematisch sind, müsse deshalb vor allem die Politik ihre Produktion regulieren oder beenden, anstatt die Verantwortung auf private Kaufentscheidungen abzuwälzen.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass individuelle Entscheidungen vollkommen wirkungslos sind oder Menschen Tierausbeutung bewusst unterstützen sollten. Es argumentiert vielmehr, dass persönliche Konsumentscheidungen allein das bestehende System nicht überwinden können und die entscheidenden Veränderungen deshalb auf politischer und wirtschaftlicher Ebene stattfinden müssen.",
+    "meaning": "Diese Ausrede betrachtet Tierausbeutung als strukturelles Problem, das durch Gesetze, Subventionen, wirtschaftliche Interessen und das verfügbare Lebensmittelangebot geprägt wird. Einzelne Konsumentinnen und Konsumenten hätten darauf nur begrenzten Einfluss. Wenn Tierprodukte moralisch problematisch sind, müsse deshalb vor allem die Politik ihre Produktion regulieren oder beenden, anstatt die Verantwortung auf private Kaufentscheidungen abzuwälzen.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass individuelle Entscheidungen vollkommen wirkungslos sind oder Menschen Tierausbeutung bewusst unterstützen sollten. Sie argumentiert vielmehr, dass persönliche Konsumentscheidungen allein das bestehende System nicht überwinden können und die entscheidenden Veränderungen deshalb auf politischer und wirtschaftlicher Ebene stattfinden müssen.",
     "commonFormulations": [
       "Die Politik muss das regeln.",
       "Erst müssen die Rahmenbedingungen stimmen."
@@ -914,8 +914,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "gesundheit-umwelt-nachhaltigkeit",
     "categoryLabel": "Gesundheit, Umwelt & Nachhaltigkeit",
-    "meaning": "Dieses Argument verweist darauf, dass Veganerinnen und Veganer einige Nährstoffe durchschnittlich in geringeren Mengen aufnehmen. Besonders Vitamin B12, Protein, Kalzium, Eisen, Zink, Jod, Selen, Vitamin D sowie die langkettigen Omega‑3-Fettsäuren EPA und DHA gelten als potenziell kritisch. Daraus wird geschlossen, dass Tierprodukte für eine zuverlässige Nährstoffversorgung notwendig seien und vegane Ernährung ein erhöhtes Mangelrisiko darstelle.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass jede vegan lebende Person mangelernährt ist oder pflanzliche Lebensmittel keinerlei wertvolle Nährstoffe liefern. Es argumentiert vielmehr, dass eine vegane Ernährung mehr Planung, angereicherte Lebensmittel oder Supplemente erfordert und deshalb weniger sicher oder weniger natürlich sei als eine Ernährung mit Tierprodukten.",
+    "meaning": "Diese Ausrede verweist darauf, dass Veganerinnen und Veganer einige Nährstoffe durchschnittlich in geringeren Mengen aufnehmen. Besonders Vitamin B12, Protein, Kalzium, Eisen, Zink, Jod, Selen, Vitamin D sowie die langkettigen Omega‑3-Fettsäuren EPA und DHA gelten als potenziell kritisch. Daraus wird geschlossen, dass Tierprodukte für eine zuverlässige Nährstoffversorgung notwendig seien und vegane Ernährung ein erhöhtes Mangelrisiko darstelle.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass jede vegan lebende Person mangelernährt ist oder pflanzliche Lebensmittel keinerlei wertvolle Nährstoffe liefern. Sie argumentiert vielmehr, dass eine vegane Ernährung mehr Planung, angereicherte Lebensmittel oder Supplemente erfordert und deshalb weniger sicher oder weniger natürlich sei als eine Ernährung mit Tierprodukten.",
     "commonFormulations": [
       "Veganern fehlen Proteine.",
       "Was ist mit Vitamin B12?",
@@ -939,8 +939,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "gesundheit-umwelt-nachhaltigkeit",
     "categoryLabel": "Gesundheit, Umwelt & Nachhaltigkeit",
-    "meaning": "Dieses Argument verweist darauf, dass der Nährstoffgehalt eines Lebensmittels nicht mit der tatsächlich vom Körper aufgenommenen Menge identisch ist. Pflanzen enthalten unter anderem Phytate, Oxalate, Polyphenole und andere Substanzen, welche die Aufnahme bestimmter Mineralstoffe oder die Verdauung von Proteinen beeinträchtigen können. Daraus wird geschlossen, dass pflanzliche Nährstoffquellen minderwertig seien und Tierprodukte für eine zuverlässige Versorgung benötigt würden.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass Pflanzen überhaupt keine verwertbaren Nährstoffe liefern oder jede vegan lebende Person einen Mangel entwickelt. Es argumentiert vielmehr, dass wegen der teilweise geringeren Bioverfügbarkeit größere Mengen, eine gezielte Lebensmittelkombination oder Supplemente erforderlich seien und eine vegane Ernährung deshalb weniger zuverlässig als eine Ernährung mit Tierprodukten sei.",
+    "meaning": "Diese Ausrede verweist darauf, dass der Nährstoffgehalt eines Lebensmittels nicht mit der tatsächlich vom Körper aufgenommenen Menge identisch ist. Pflanzen enthalten unter anderem Phytate, Oxalate, Polyphenole und andere Substanzen, welche die Aufnahme bestimmter Mineralstoffe oder die Verdauung von Proteinen beeinträchtigen können. Daraus wird geschlossen, dass pflanzliche Nährstoffquellen minderwertig seien und Tierprodukte für eine zuverlässige Versorgung benötigt würden.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass Pflanzen überhaupt keine verwertbaren Nährstoffe liefern oder jede vegan lebende Person einen Mangel entwickelt. Sie argumentiert vielmehr, dass wegen der teilweise geringeren Bioverfügbarkeit größere Mengen, eine gezielte Lebensmittelkombination oder Supplemente erforderlich seien und eine vegane Ernährung deshalb weniger zuverlässig als eine Ernährung mit Tierprodukten sei.",
     "commonFormulations": [
       "Pflanzliches Eisen wird schlechter aufgenommen.",
       "Proteine aus Pflanzen sind minderwertig.",
@@ -964,8 +964,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "gesundheit-umwelt-nachhaltigkeit",
     "categoryLabel": "Gesundheit, Umwelt & Nachhaltigkeit",
-    "meaning": "Dieses Argument stellt den Sinn einer veganen Supplementierung infrage. Tierprodukte liefern Vitamin B12 und weitere potenziell kritische Nährstoffe bereits als Bestandteil gewöhnlicher Lebensmittel. Sie zu essen erscheint deshalb natürlicher, einfacher und zuverlässiger, als dauerhaft Tabletten einzunehmen oder auf angereicherte Ersatzprodukte angewiesen zu sein.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass Supplemente wirkungslos oder gesundheitsschädlich sind. Es argumentiert vielmehr, dass sie eine unnötige künstliche Ersatzlösung darstellen, solange sich dieselben Nährstoffe einfacher durch Fleisch, Milch, Eier oder Fisch aufnehmen lassen.",
+    "meaning": "Diese Ausrede stellt den Sinn einer veganen Supplementierung infrage. Tierprodukte liefern Vitamin B12 und weitere potenziell kritische Nährstoffe bereits als Bestandteil gewöhnlicher Lebensmittel. Sie zu essen erscheint deshalb natürlicher, einfacher und zuverlässiger, als dauerhaft Tabletten einzunehmen oder auf angereicherte Ersatzprodukte angewiesen zu sein.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass Supplemente wirkungslos oder gesundheitsschädlich sind. Sie argumentiert vielmehr, dass sie eine unnötige künstliche Ersatzlösung darstellen, solange sich dieselben Nährstoffe einfacher durch Fleisch, Milch, Eier oder Fisch aufnehmen lassen.",
     "commonFormulations": [
       "Warum supplementieren, wenn man Fleisch essen kann?",
       "Eine natürliche Ernährung braucht keine Tabletten.",
@@ -989,8 +989,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "gesundheit-umwelt-nachhaltigkeit",
     "categoryLabel": "Gesundheit, Umwelt & Nachhaltigkeit",
-    "meaning": "Dieses Argument verweist auf Lebensphasen, in denen der Nährstoffbedarf erhöht, die verfügbaren körpereigenen Speicher geringer oder die Folgen eines Mangels besonders schwerwiegend sein können. Kinder benötigen Nährstoffe für Wachstum und Entwicklung, Schwangere und Stillende versorgen zusätzlich das Kind und ältere Menschen können weniger essen oder bestimmte Nährstoffe schlechter aufnehmen. Tierprodukte gelten deshalb als besonders sichere und konzentrierte Quellen, auf die diese Gruppen nicht verzichten sollten.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass jede vegane Ernährung in diesen Lebensphasen zwangsläufig zu Schäden führt. Es argumentiert vielmehr, dass das Risiko einer fehlerhaften Durchführung und möglicher irreversibler Folgen so hoch sei, dass der Verzicht auf Tierprodukte bei diesen Gruppen nicht verantwortet werden könne.",
+    "meaning": "Diese Ausrede verweist auf Lebensphasen, in denen der Nährstoffbedarf erhöht, die verfügbaren körpereigenen Speicher geringer oder die Folgen eines Mangels besonders schwerwiegend sein können. Kinder benötigen Nährstoffe für Wachstum und Entwicklung, Schwangere und Stillende versorgen zusätzlich das Kind und ältere Menschen können weniger essen oder bestimmte Nährstoffe schlechter aufnehmen. Tierprodukte gelten deshalb als besonders sichere und konzentrierte Quellen, auf die diese Gruppen nicht verzichten sollten.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass jede vegane Ernährung in diesen Lebensphasen zwangsläufig zu Schäden führt. Sie argumentiert vielmehr, dass das Risiko einer fehlerhaften Durchführung und möglicher irreversibler Folgen so hoch sei, dass der Verzicht auf Tierprodukte bei diesen Gruppen nicht verantwortet werden könne.",
     "commonFormulations": [
       "Kinder sollten nicht vegan ernährt werden.",
       "Schwangere brauchen Tierprodukte.",
@@ -1014,8 +1014,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "gesundheit-umwelt-nachhaltigkeit",
     "categoryLabel": "Gesundheit, Umwelt & Nachhaltigkeit",
-    "meaning": "Dieses Argument verweist auf Menschen, deren Lebensmittelauswahl durch Erkrankungen, Allergien oder Verdauungsstörungen bereits stark eingeschränkt ist. Wenn zusätzlich sämtliche Tierprodukte ausgeschlossen werden, könnten zu wenige verträgliche Protein-, Energie- oder Nährstoffquellen verbleiben. Daraus wird geschlossen, dass Veganismus nicht für alle Menschen gesundheitlich durchführbar und deshalb keine allgemeine moralische Verpflichtung sein könne.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass jede chronisch kranke Person Tierprodukte benötigt oder pflanzliche Ernährung Krankheiten grundsätzlich verschlechtert. Es argumentiert vielmehr, dass es einzelne medizinische Situationen gibt, in denen eine vollständig vegane Ernährung unverhältnismäßig schwierig, riskant oder mit den momentan verfügbaren Lebensmitteln und medizinischen Produkten nicht sicher umsetzbar sein kann.",
+    "meaning": "Diese Ausrede verweist auf Menschen, deren Lebensmittelauswahl durch Erkrankungen, Allergien oder Verdauungsstörungen bereits stark eingeschränkt ist. Wenn zusätzlich sämtliche Tierprodukte ausgeschlossen werden, könnten zu wenige verträgliche Protein-, Energie- oder Nährstoffquellen verbleiben. Daraus wird geschlossen, dass Veganismus nicht für alle Menschen gesundheitlich durchführbar und deshalb keine allgemeine moralische Verpflichtung sein könne.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass jede chronisch kranke Person Tierprodukte benötigt oder pflanzliche Ernährung Krankheiten grundsätzlich verschlechtert. Sie argumentiert vielmehr, dass es einzelne medizinische Situationen gibt, in denen eine vollständig vegane Ernährung unverhältnismäßig schwierig, riskant oder mit den momentan verfügbaren Lebensmitteln und medizinischen Produkten nicht sicher umsetzbar sein kann.",
     "commonFormulations": [
       "Manche Menschen können aus gesundheitlichen Gründen nicht vegan leben.",
       "Was ist mit Allergien und Unverträglichkeiten?",
@@ -1038,8 +1038,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "gesundheit-umwelt-nachhaltigkeit",
     "categoryLabel": "Gesundheit, Umwelt & Nachhaltigkeit",
-    "meaning": "Dieses Argument kritisiert industriell hergestellte Fleisch-, Milch-, Käse- und Eialternativen wegen ihrer langen Zutatenlisten, Zusatzstoffe und aufwendigen Herstellungsverfahren. Hochverarbeitete Lebensmittel werden mit gesundheitlichen Risiken verbunden, woraus geschlossen wird, dass vegane Ernährung gesundheitlich nicht überlegen oder sogar besonders künstlich sei.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass alle pflanzlichen Lebensmittel hochverarbeitet oder sämtliche Zusatzstoffe schädlich sind. Es argumentiert vielmehr, dass viele Produkte, mit denen Tierprodukte ersetzt werden, ernährungsphysiologisch fragwürdig seien und deshalb keine überzeugende Alternative zu weniger stark verarbeiteten tierischen Lebensmitteln darstellten.",
+    "meaning": "Diese Ausrede kritisiert industriell hergestellte Fleisch-, Milch-, Käse- und Eialternativen wegen ihrer langen Zutatenlisten, Zusatzstoffe und aufwendigen Herstellungsverfahren. Hochverarbeitete Lebensmittel werden mit gesundheitlichen Risiken verbunden, woraus geschlossen wird, dass vegane Ernährung gesundheitlich nicht überlegen oder sogar besonders künstlich sei.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass alle pflanzlichen Lebensmittel hochverarbeitet oder sämtliche Zusatzstoffe schädlich sind. Sie argumentiert vielmehr, dass viele Produkte, mit denen Tierprodukte ersetzt werden, ernährungsphysiologisch fragwürdig seien und deshalb keine überzeugende Alternative zu weniger stark verarbeiteten tierischen Lebensmitteln darstellten.",
     "commonFormulations": [
       "Vegane Ersatzprodukte sind total verarbeitet.",
       "Da ist nur Chemie drin.",
@@ -1062,8 +1062,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "gesundheit-umwelt-nachhaltigkeit",
     "categoryLabel": "Gesundheit, Umwelt & Nachhaltigkeit",
-    "meaning": "Dieses Argument verweist auf den hohen Wasserbedarf des Avocado- und Mandelanbaus, lange Transportwege, Monokulturen und ökologische Schäden in den Anbauregionen. Weil beide Lebensmittel stark mit moderner veganer Ernährung verbunden werden, sollen sie zeigen, dass pflanzliche Lebensmittel keineswegs automatisch umweltfreundlich sind und einzelne Tierprodukte möglicherweise eine bessere Umweltbilanz besitzen.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass jedes Fleisch umweltfreundlich oder jede Avocado und Mandel gleichermaßen schädlich ist. Es argumentiert vielmehr, dass beliebte vegane Lebensmittel in einzelnen Umweltkategorien sehr schlecht abschneiden können und die ökologische Überlegenheit veganer Ernährung deshalb übertrieben oder widersprüchlich sei.",
+    "meaning": "Diese Ausrede verweist auf den hohen Wasserbedarf des Avocado- und Mandelanbaus, lange Transportwege, Monokulturen und ökologische Schäden in den Anbauregionen. Weil beide Lebensmittel stark mit moderner veganer Ernährung verbunden werden, sollen sie zeigen, dass pflanzliche Lebensmittel keineswegs automatisch umweltfreundlich sind und einzelne Tierprodukte möglicherweise eine bessere Umweltbilanz besitzen.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass jedes Fleisch umweltfreundlich oder jede Avocado und Mandel gleichermaßen schädlich ist. Sie argumentiert vielmehr, dass beliebte vegane Lebensmittel in einzelnen Umweltkategorien sehr schlecht abschneiden können und die ökologische Überlegenheit veganer Ernährung deshalb übertrieben oder widersprüchlich sei.",
     "commonFormulations": [
       "Avocados sind schlimmer als Fleisch.",
       "Mandeln verbrauchen viel Wasser.",
@@ -1087,8 +1087,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "gesundheit-umwelt-nachhaltigkeit",
     "categoryLabel": "Gesundheit, Umwelt & Nachhaltigkeit",
-    "meaning": "Dieses Argument stellt regionale ökologische Tierhaltung als umweltverträgliche Alternative zur industriellen Massentierhaltung dar. Kurze Transportwege, der Verzicht auf synthetisches Düngemittel sowie eine stärkere Kreislaufwirtschaft sollen die ökologischen Probleme der Fleischproduktion erheblich reduzieren. Tierhaltung müsse deshalb nicht abgeschafft, sondern lediglich regionaler, extensiver und ökologischer gestaltet werden.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass beliebig große Mengen Biofleisch produziert werden können oder jede ökologische Tierhaltung vollständig klimaneutral ist. Es argumentiert vielmehr, dass eine begrenzte, regional angepasste Tierhaltung ökologisch vertretbar sein könne und vollständiger Veganismus deshalb für eine nachhaltige Landwirtschaft nicht erforderlich sei.",
+    "meaning": "Diese Ausrede stellt regionale ökologische Tierhaltung als umweltverträgliche Alternative zur industriellen Massentierhaltung dar. Kurze Transportwege, der Verzicht auf synthetisches Düngemittel sowie eine stärkere Kreislaufwirtschaft sollen die ökologischen Probleme der Fleischproduktion erheblich reduzieren. Tierhaltung müsse deshalb nicht abgeschafft, sondern lediglich regionaler, extensiver und ökologischer gestaltet werden.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass beliebig große Mengen Biofleisch produziert werden können oder jede ökologische Tierhaltung vollständig klimaneutral ist. Sie argumentiert vielmehr, dass eine begrenzte, regional angepasste Tierhaltung ökologisch vertretbar sein könne und vollständiger Veganismus deshalb für eine nachhaltige Landwirtschaft nicht erforderlich sei.",
     "commonFormulations": [
       "Ich kaufe nur regionales Bio-Fleisch.",
       "Nachhaltige Weidehaltung ist okay."
@@ -1110,8 +1110,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "gesundheit-umwelt-nachhaltigkeit",
     "categoryLabel": "Gesundheit, Umwelt & Nachhaltigkeit",
-    "meaning": "Dieses Argument verweist auf die ökologischen Schäden des Pflanzenanbaus. Herbizide, Insektizide und Fungizide können Nichtzielorganismen schädigen, Böden und Gewässer belasten sowie zum Rückgang von Insekten und anderen Arten beitragen. Weil eine vegane Ernährung vollständig auf pflanzlichen Lebensmitteln beruht, wird daraus geschlossen, dass sie diese Form der Umweltzerstörung verstärke oder zumindest nicht umweltfreundlicher als Tierhaltung sei.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass ausschließlich für Veganerinnen und Veganer angebaute Pflanzen mit Pestiziden behandelt werden oder sämtliche Pestizide gleich gefährlich sind. Es argumentiert vielmehr, dass auch pflanzliche Landwirtschaft erhebliche Umweltschäden verursacht und der Verzicht auf Tierprodukte diese Probleme nicht beseitigt.",
+    "meaning": "Diese Ausrede verweist auf die ökologischen Schäden des Pflanzenanbaus. Herbizide, Insektizide und Fungizide können Nichtzielorganismen schädigen, Böden und Gewässer belasten sowie zum Rückgang von Insekten und anderen Arten beitragen. Weil eine vegane Ernährung vollständig auf pflanzlichen Lebensmitteln beruht, wird daraus geschlossen, dass sie diese Form der Umweltzerstörung verstärke oder zumindest nicht umweltfreundlicher als Tierhaltung sei.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass ausschließlich für Veganerinnen und Veganer angebaute Pflanzen mit Pestiziden behandelt werden oder sämtliche Pestizide gleich gefährlich sind. Sie argumentiert vielmehr, dass auch pflanzliche Landwirtschaft erhebliche Umweltschäden verursacht und der Verzicht auf Tierprodukte diese Probleme nicht beseitigt.",
     "commonFormulations": [
       "Für Pflanzen sterben durch Pestizide auch Tiere.",
       "Dein Gemüse ist auch nicht unschuldig.",
@@ -1134,8 +1134,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "veganer-innen",
     "categoryLabel": "Veganerinnen & Veganer",
-    "meaning": "Dieses Argument kritisiert das Auftreten und die moralischen Forderungen veganer Aktivistinnen und Aktivisten. Ihre Sprache sei aggressiv, kompromisslos oder verurteilend, während die vollständige Ablehnung sämtlicher Tiernutzung als radikales Weltbild erscheint. Weil Veganerinnen und Veganer andere Menschen von dieser Position überzeugen möchten, wird ihr Aktivismus als Missionierung verstanden, die persönliche Entscheidungen und abweichende Lebensweisen nicht respektiert.",
-    "notMeaning": "Das Argument behauptet nicht, dass alle Veganerinnen und Veganer gewalttätig seien oder jede Form der Aufklärung unzulässig sei. Es argumentiert vielmehr, dass ein sichtbarer Teil der Bewegung seine Überzeugungen mit unangemessener Härte vertritt, Kompromisse ablehnt und dadurch eine komplexe gesellschaftliche Frage auf ein absolutes Gut-Böse-Schema reduziert.",
+    "meaning": "Diese Ausrede kritisiert das Auftreten und die moralischen Forderungen veganer Aktivistinnen und Aktivisten. Ihre Sprache sei aggressiv, kompromisslos oder verurteilend, während die vollständige Ablehnung sämtlicher Tiernutzung als radikales Weltbild erscheint. Weil Veganerinnen und Veganer andere Menschen von dieser Position überzeugen möchten, wird ihr Aktivismus als Missionierung verstanden, die persönliche Entscheidungen und abweichende Lebensweisen nicht respektiert.",
+    "notMeaning": "Die Ausrede behauptet nicht, dass alle Veganerinnen und Veganer gewalttätig seien oder jede Form der Aufklärung unzulässig sei. Sie argumentiert vielmehr, dass ein sichtbarer Teil der Bewegung seine Überzeugungen mit unangemessener Härte vertritt, Kompromisse ablehnt und dadurch eine komplexe gesellschaftliche Frage auf ein absolutes Gut-Böse-Schema reduziert.",
     "commonFormulations": [
       "Veganer sind militant.",
       "Ihr missioniert die ganze Zeit.",
@@ -1159,8 +1159,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "veganer-innen",
     "categoryLabel": "Veganerinnen & Veganer",
-    "meaning": "Dieses Argument bezweifelt die Repräsentativität veganer Undercover-Aufnahmen. Aktivistinnen und Aktivisten würden gezielt besonders schlimme, teilweise veraltete oder ausländische Fälle zeigen und dadurch den falschen Eindruck erzeugen, solche Zustände seien in der gesamten Tierindustrie üblich.",
-    "notMeaning": "Das Argument bestreitet nicht unbedingt, dass Missstände vorkommen. Es behauptet vielmehr, dass außergewöhnliche Verstöße als Normalzustand dargestellt werden und deshalb keine Ablehnung der gesamten Tierhaltung rechtfertigen.",
+    "meaning": "Diese Ausrede bezweifelt die Repräsentativität veganer Undercover-Aufnahmen. Aktivistinnen und Aktivisten würden gezielt besonders schlimme, teilweise veraltete oder ausländische Fälle zeigen und dadurch den falschen Eindruck erzeugen, solche Zustände seien in der gesamten Tierindustrie üblich.",
+    "notMeaning": "Die Ausrede bestreitet nicht unbedingt, dass Missstände vorkommen. Sie behauptet vielmehr, dass außergewöhnliche Verstöße als Normalzustand dargestellt werden und deshalb keine Ablehnung der gesamten Tierhaltung rechtfertigen.",
     "commonFormulations": [
       "Veganer zeigen nur die schlimmsten Fälle.",
       "Das ist alles Propaganda.",
@@ -1184,8 +1184,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "veganer-innen",
     "categoryLabel": "Veganerinnen & Veganer",
-    "meaning": "Dieses Argument unterstellt Veganerinnen und Veganern Menschenfeindlichkeit. Ihre Kritik an der Tierhaltung richte sich gegen Landwirtinnen und Landwirte persönlich, während sie das Wohlergehen von Tieren über menschliche Existenzen und Bedürfnisse stellten.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass jede vegane Person Bauern offen hasst. Es besagt vielmehr, dass vegane Kritik zu wenig Verständnis für die betroffenen Menschen und ihre wirtschaftliche Situation zeige.",
+    "meaning": "Diese Ausrede unterstellt Veganerinnen und Veganern Menschenfeindlichkeit. Ihre Kritik an der Tierhaltung richte sich gegen Landwirtinnen und Landwirte persönlich, während sie das Wohlergehen von Tieren über menschliche Existenzen und Bedürfnisse stellten.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass jede vegane Person Bauern offen hasst. Sie besagt vielmehr, dass vegane Kritik zu wenig Verständnis für die betroffenen Menschen und ihre wirtschaftliche Situation zeige.",
     "commonFormulations": [
       "Veganer hassen Bauern.",
       "Ihr liebt Tiere mehr als Menschen.",
@@ -1209,8 +1209,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "veganer-innen",
     "categoryLabel": "Veganerinnen & Veganer",
-    "meaning": "Dieses Argument wirft Veganerinnen und Veganern vor, sich aufgrund ihrer Lebensweise als bessere Menschen zu betrachten, Nichtveganerinnen und Nichtveganer abzuwerten und die eigene moralische Fehlbarkeit zu übersehen.",
-    "notMeaning": "Das Argument bestreitet nicht unbedingt die ethischen Gründe für Veganismus. Es kritisiert vor allem das Gefühl moralischer Überlegenheit, das manche Veganerinnen und Veganer offen oder unterschwellig vermitteln.",
+    "meaning": "Diese Ausrede wirft Veganerinnen und Veganern vor, sich aufgrund ihrer Lebensweise als bessere Menschen zu betrachten, Nichtveganerinnen und Nichtveganer abzuwerten und die eigene moralische Fehlbarkeit zu übersehen.",
+    "notMeaning": "Die Ausrede bestreitet nicht unbedingt die ethischen Gründe für Veganismus. Sie kritisiert vor allem das Gefühl moralischer Überlegenheit, das manche Veganerinnen und Veganer offen oder unterschwellig vermitteln.",
     "commonFormulations": [
       "Veganer halten sich für etwas Besseres.",
       "Ihr schaut auf andere herab.",
@@ -1233,8 +1233,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "veganer-innen",
     "categoryLabel": "Veganerinnen & Veganer",
-    "meaning": "Dieses Argument wirft Veganerinnen und Veganern vor, Tier- und Umweltschutz zu fordern, während sie durch SUVs, Flugreisen, Smartphones oder anderen Konsum selbst erhebliche Schäden verursachen.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass Tierprodukte unproblematisch sind. Es soll zeigen, dass Veganerinnen und Veganer ihre eigenen moralischen Ansprüche nicht konsequent erfüllen.",
+    "meaning": "Diese Ausrede wirft Veganerinnen und Veganern vor, Tier- und Umweltschutz zu fordern, während sie durch SUVs, Flugreisen, Smartphones oder anderen Konsum selbst erhebliche Schäden verursachen.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass Tierprodukte unproblematisch sind. Sie soll zeigen, dass Veganerinnen und Veganer ihre eigenen moralischen Ansprüche nicht konsequent erfüllen.",
     "commonFormulations": [
       "Veganer sind Heuchler.",
       "Du hast doch auch ein Handy.",
@@ -1258,8 +1258,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "veganer-innen",
     "categoryLabel": "Veganerinnen & Veganer",
-    "meaning": "Dieses Argument stellt Veganismus als teure und lebensfremde Bewegung privilegierter Menschen dar, die alltägliche finanzielle, gesundheitliche oder soziale Schwierigkeiten nicht verstehen würden.",
-    "notMeaning": "Das Argument behauptet nicht nur, dass die Umstellung unterschiedlich schwierig sein kann. Es leitet daraus ab, dass die vegane Forderung selbst realitätsfern oder ungerecht sei.",
+    "meaning": "Diese Ausrede stellt Veganismus als teure und lebensfremde Bewegung privilegierter Menschen dar, die alltägliche finanzielle, gesundheitliche oder soziale Schwierigkeiten nicht verstehen würden.",
+    "notMeaning": "Die Ausrede behauptet nicht nur, dass die Umstellung unterschiedlich schwierig sein kann. Sie leitet daraus ab, dass die vegane Forderung selbst realitätsfern oder ungerecht sei.",
     "commonFormulations": [
       "Veganismus ist privilegiert.",
       "Das können sich nur Großstadtmenschen leisten.",
@@ -1283,8 +1283,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "veganer-innen",
     "categoryLabel": "Veganerinnen & Veganer",
-    "meaning": "Dieses Argument versucht, vegetarische oder vegane Ideale durch eine negative historische Assoziation zu diskreditieren. Befürworter verweisen auf Hitler, um zu zeigen, dass Tierfreundlichkeit oder Fleischverzicht moralisch nichts bedeute.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass Hitlers Ernährung seine Verbrechen verursachte. Es wird jedoch oft behauptet, Veganerinnen und Veganer seien ebenso fanatisch wie Hitler.",
+    "meaning": "Diese Ausrede versucht, vegetarische oder vegane Ideale durch eine negative historische Assoziation zu diskreditieren. Befürworter verweisen auf Hitler, um zu zeigen, dass Tierfreundlichkeit oder Fleischverzicht moralisch nichts bedeute.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass Hitlers Ernährung seine Verbrechen verursachte. Es wird jedoch oft behauptet, Veganerinnen und Veganer seien ebenso fanatisch wie Hitler.",
     "commonFormulations": [
       "Hitler war Vegetarier.",
       "Ihr Veganer seid so fanatisch wir Hitler.",
@@ -1308,8 +1308,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "veganer-innen",
     "categoryLabel": "Veganerinnen & Veganer",
-    "meaning": "Dieses Argument sieht einen Widerspruch darin, Tierprodukte abzulehnen, aber ihren Geschmack, ihre Bezeichnung oder ihr Aussehen mit pflanzlichen Alternativen nachzuahmen.",
-    "notMeaning": "Das Argument bestreitet nicht unbedingt, dass pflanzliche Alternativen ohne Tierausbeutung hergestellt werden. Es hinterfragt, weshalb Veganerinnen und Veganer etwas imitieren, das sie moralisch ablehnen.",
+    "meaning": "Diese Ausrede sieht einen Widerspruch darin, Tierprodukte abzulehnen, aber ihren Geschmack, ihre Bezeichnung oder ihr Aussehen mit pflanzlichen Alternativen nachzuahmen.",
+    "notMeaning": "Die Ausrede bestreitet nicht unbedingt, dass pflanzliche Alternativen ohne Tierausbeutung hergestellt werden. Sie hinterfragt, weshalb Veganerinnen und Veganer etwas imitieren, das sie moralisch ablehnen.",
     "commonFormulations": [
       "Warum imitiert ihr Fleisch?",
       "Wenn du Fleisch vermisst, iss doch echtes.",
@@ -1333,8 +1333,8 @@ export const cards: ArgumentCard[] = [
     },
     "categorySlug": "veganer-innen",
     "categoryLabel": "Veganerinnen & Veganer",
-    "meaning": "Dieses Argument verweist auf Tiere, die durch Erntemaschinen, Pestizide und die Veränderung ihrer Lebensräume beim Pflanzenanbau sterben. Weil auch vegane Ernährung Tierleid verursacht, sei sie inkonsequent oder nicht besser als der Konsum von Tierprodukten.",
-    "notMeaning": "Das Argument behauptet nicht unbedingt, dass gleich viele Tiere sterben. Bereits die Existenz von Erntetoten soll zeigen, dass eine vollständig tierleidfreie Ernährung unmöglich sei.",
+    "meaning": "Diese Ausrede verweist auf Tiere, die durch Erntemaschinen, Pestizide und die Veränderung ihrer Lebensräume beim Pflanzenanbau sterben. Weil auch vegane Ernährung Tierleid verursacht, sei sie inkonsequent oder nicht besser als der Konsum von Tierprodukten.",
+    "notMeaning": "Die Ausrede behauptet nicht unbedingt, dass gleich viele Tiere sterben. Bereits die Existenz von Erntetoten soll zeigen, dass eine vollständig tierleidfreie Ernährung unmöglich sei.",
     "commonFormulations": [
       "Bei der Ernte sterben auch Tiere.",
       "Für dein Gemüse werden Mäuse getötet.",

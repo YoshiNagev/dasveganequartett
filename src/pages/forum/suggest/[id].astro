@@ -59,17 +59,17 @@ const argumentProfile = Array.isArray(argument?.profiles)
   : argument?.profiles;
 ---
 
-<BaseLayout design="editorial" title={`${argument.title} · Vorgeschlagenes Argument`} noindex={true}>
+<BaseLayout design="editorial" title={`${argument.title} · Vorgeschlagene Ausrede`} noindex={true}>
   <div class="ef-forum">
   <ForumNav currentPath={Astro.url.pathname} />
   <section class="thread-page">
     <a class="back-link" href="/forum/suggest">
-      ← Zurück zu vorgeschlagenen Argumenten
+      ← Zurück zu vorgeschlagenen Ausreden
     </a>
 
     <div class="thread-hero upgraded">
       <div>
-        <p class="eyebrow">Vorgeschlagenes Argument</p>
+        <p class="eyebrow">Vorgeschlagene Ausrede</p>
         <h1>{argument.title}</h1>
         <p>{argument.description}</p>
       </div>
@@ -87,7 +87,7 @@ const argumentProfile = Array.isArray(argument?.profiles)
       <div class="section-heading-row">
         <div>
           <p class="eyebrow">Diskussionen</p>
-          <h2>Threads zu diesem Argument</h2>
+          <h2>Threads zu dieser Ausrede</h2>
         </div>
       </div>
 
@@ -102,7 +102,7 @@ const argumentProfile = Array.isArray(argument?.profiles)
           <div class="empty-state">
             <h3>Noch keine Threads</h3>
             <p>
-              Starte die erste Diskussion zu diesem vorgeschlagenen Argument.
+              Starte die erste Diskussion zu dieser vorgeschlagenen Ausrede.
             </p>
           </div>
         )

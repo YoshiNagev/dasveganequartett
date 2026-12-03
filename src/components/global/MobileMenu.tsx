@@ -65,11 +65,11 @@ export default function MobileMenu({ shopLabel = "Shop" }: { shopLabel?: string 
         >
           <a href="/" onClick={closeMenu}>Home</a>
           <a href="/rules" onClick={closeMenu}>Spielanleitung</a>
-          <a href="/cards" onClick={closeMenu}>Argumente</a>
+          <a href="/cards" onClick={closeMenu}>Karten</a>
           <a href="/forum" onClick={closeMenu}>Forum</a>
           <a href="/forum/threads" onClick={closeMenu}>Alle Threads</a>
           <a href="/forum/suggest" onClick={closeMenu}>
-            Zusätzliche Argumente
+            Zusätzliche Ausreden
           </a>
 
           {isLoggedIn ? (

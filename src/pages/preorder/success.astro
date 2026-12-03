@@ -55,7 +55,7 @@ const amountTotal =
       </dl>
     )}
     {paid && <div class="ec-note"><h2>Lieferung</h2><p><strong>{deliveryNote}</strong></p><p>{processingNote}</p></div>}
-    {paid && <div class="ec-note"><h2>Dein Spiel beginnt schon online.</h2><p>Bis dein Deck ankommt, kannst du alle 54 Argumente online entdecken.</p><p>Die Verarbeitung und die Bestätigungsmail können einen Moment dauern. Falls du die E-Mail nicht findest, schau auch im Spamordner nach.</p></div>}
+    {paid && <div class="ec-note"><h2>Dein Spiel beginnt schon online.</h2><p>Bis dein Deck ankommt, kannst du alle 54 Ausreden online entdecken.</p><p>Die Verarbeitung und die Bestätigungsmail können einen Moment dauern. Falls du die E-Mail nicht findest, schau auch im Spamordner nach.</p></div>}
     <div class="ec-actions">
       {paid ? <a class="ec-primary" href="/cards">Alle Karten entdecken <span aria-hidden="true">→</span></a> : !errorMessage && <a class="ec-primary" href={Astro.url.pathname + Astro.url.search}>Status erneut prüfen</a>}
       <a href="/">Zur Startseite</a>

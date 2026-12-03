@@ -8,9 +8,9 @@ const returnTo = safeReturnPath(Astro.url.searchParams.get("returnTo"));
 ---
 <BaseLayout design="editorial" title="Einloggen" noindex={true}>
   <section class="ea-page" aria-labelledby="auth-title">
-    <div class="ea-copy"><p class="ed-kicker">Das Vegane Quartett · Dein Konto</p><h1 id="auth-title">Willkommen<br />zurück.</h1><p class="ea-lead">Deine Argumente, deine Gespräche, dein Quartett. Logge dich ein und mach dort weiter, wo du aufgehört hast.</p>
+    <div class="ea-copy"><p class="ed-kicker">Das Vegane Quartett · Dein Konto</p><h1 id="auth-title">Willkommen<br />zurück.</h1><p class="ea-lead">Deine Karten, deine Gespräche, dein Quartett. Logge dich ein und mach dort weiter, wo du aufgehört hast.</p>
       {["/preorder", "/shop"].includes(returnTo) && <p class="ea-return">Nach dem Einloggen geht es zurück zu deiner Bestellung.</p>}
-      <aside class="ea-note"><h2>Mitdiskutieren</h2><p>Mit deinem kostenlosen Konto kannst du Beiträge schreiben, bewerten und neue Argumente vorschlagen.</p></aside>
+      <aside class="ea-note"><h2>Mitdiskutieren</h2><p>Mit deinem kostenlosen Konto kannst du Beiträge schreiben, bewerten und neue Ausreden vorschlagen.</p></aside>
       <a class="ea-explore" href="/cards">Erst einmal die Karten entdecken <span aria-hidden="true">↗</span></a>
     </div>
     <div class="ea-panel"><LoginForm client:load returnTo={returnTo} /><noscript><p class="ea-noscript">Bitte aktiviere JavaScript, um dich einzuloggen oder ein Konto zu erstellen.</p></noscript></div>

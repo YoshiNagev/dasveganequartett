@@ -32,7 +32,7 @@ export default function SuggestArgumentForm() {
     }
 
     if (description.trim().length < 20) {
-      setMessage("Bitte beschreibe das Argument etwas ausführlicher.");
+      setMessage("Bitte beschreibe die Ausrede etwas ausführlicher.");
       return;
     }
 
@@ -50,7 +50,7 @@ export default function SuggestArgumentForm() {
       setMessage(
         error instanceof Error
           ? error.message
-          : "Argument konnte nicht vorgeschlagen werden."
+          : "Die Ausrede konnte nicht vorgeschlagen werden."
       );
     } finally {
       setSubmitting(false);
@@ -69,7 +69,7 @@ export default function SuggestArgumentForm() {
     return (
       <div className="create-thread-form">
         <p className="form-message">
-          Melde dich an, um ein neues Argument vorzuschlagen.
+          Melde dich an, um eine neue Ausrede vorzuschlagen.
         </p>
 
         <a className="create-thread-link" href={`/account/login?returnTo=${encodeURIComponent(window.location.pathname)}`}>
@@ -82,7 +82,7 @@ export default function SuggestArgumentForm() {
   return (
     <form className="create-thread-form" onSubmit={handleSubmit}>
       <label>
-        Argument
+        Ausrede
         <input
           value={title}
           onChange={(event) => setTitle(event.target.value)}
@@ -101,13 +101,13 @@ export default function SuggestArgumentForm() {
           rows={7}
           minLength={20}
           maxLength={1200}
-          placeholder="Beschreibe, wie dieses Argument typischerweise gemeint ist, wann du es hörst und warum es eine eigene Diskussion wert ist."
+          placeholder="Beschreibe, wie diese Ausrede typischerweise gemeint ist, wann du sie hörst und warum sie eine eigene Diskussion wert ist."
           required
         />
       </label>
 
       <button type="submit" disabled={submitting}>
-        {submitting ? "Wird gespeichert..." : "Argument vorschlagen"}
+        {submitting ? "Wird gespeichert..." : "Ausrede vorschlagen"}
       </button>
 
       {message && <p className="form-message" role="alert">{message}</p>}

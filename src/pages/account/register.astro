@@ -10,7 +10,7 @@ const returnTo = safeReturnPath(Astro.url.searchParams.get("returnTo"));
   <section class="ea-page" aria-labelledby="auth-title">
     <div class="ea-copy"><p class="ed-kicker">Das Vegane Quartett · Dein Konto</p><h1 id="auth-title">Dein Platz<br />am Spieltisch.</h1><p class="ea-lead">Erstelle dein Konto und diskutiere mit.</p>
       {["/preorder", "/shop"].includes(returnTo) && <p class="ea-return">Nach dem Einloggen geht es zurück zu deiner Bestellung.</p>}
-      <aside class="ea-note"><h2>Ein Konto. Viele Gespräche.</h2><p>Die Registrierung ist kostenlos. Alle 54 Argumente kannst du auch ohne Anmeldung lesen.</p></aside>
+      <aside class="ea-note"><h2>Ein Konto. Viele Gespräche.</h2><p>Die Registrierung ist kostenlos. Alle 54 Ausreden kannst du auch ohne Anmeldung lesen.</p></aside>
       <a class="ea-explore" href="/cards">Erst einmal die Karten entdecken <span aria-hidden="true">↗</span></a>
     </div>
     <div class="ea-panel"><RegisterForm client:load returnTo={returnTo} /><noscript><p class="ea-noscript">Bitte aktiviere JavaScript, um dich einzuloggen oder ein Konto zu erstellen.</p></noscript></div>

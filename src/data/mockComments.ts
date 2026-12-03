@@ -11,7 +11,7 @@ export const mockComments = [
     threadId: "pflanzen-gefuehle-antworten",
     author: "EthikEule",
     createdAt: "Vor 1 Tag",
-    body: "Genau. Das Argument versucht oft, Veganismus als inkonsequent darzustellen, übersieht aber den Umweg über Tierfutter.",
+    body: "Genau. Die Ausrede versucht oft, Veganismus als inkonsequent darzustellen, übersieht aber den Umweg über Tierfutter.",
   },
 ];
 

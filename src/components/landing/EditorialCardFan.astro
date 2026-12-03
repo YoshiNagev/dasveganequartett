@@ -1,8 +1,10 @@
 ---
+import { readEdition, editionCookie, cardImageUrl } from "../../lib/cardEdition";
+const edition = readEdition(Astro.cookies.get(editionCookie)?.value);
 const cards = [
-  { id: 1, quote: "Pflanzen haben auch Gefühle.", category: "Philosophische Argumente" },
+  { id: 1, quote: "Pflanzen haben auch Gefühle.", category: "Philosophische Ausreden" },
   { id: 16, quote: "Löwen essen auch Fleisch. Sie sind sogar darauf angewiesen.", category: "Natur, Kultur & Religion" },
-  { id: 24, quote: "Ich kannte mal einen Veganer und der ist gestorben!", category: "Dammbruchargumente" },
+  { id: 24, quote: "Ich kannte mal einen Veganer und der ist gestorben!", category: "Dammbruch-Ausreden" },
   { id: 29, quote: "Wir brauchen Tiere für Dünger.", category: "Praktikabilität, Gesellschaft & Politik" },
   { id: 37, quote: "Veganern mangelt es oft an Proteinen, Vitamin B12, Kalzium und so weiter.", category: "Gesundheit, Umwelt & Nachhaltigkeit" },
   { id: 48, quote: "Veganer hassen Bauern und lieben Tiere mehr als Menschen.", category: "Veganerinnen & Veganer" },
@@ -15,17 +17,17 @@ const cards = [
       data-position={i === 0 ? "center" : i === 1 ? "right" : i === cards.length - 1 ? "left" : "hidden"}
       tabindex={i === 0 ? 0 : -1} aria-hidden={i !== 0 ? "true" : undefined}
       aria-label={`Karte ${card.id}: ${card.quote}`}>
-      <img src={`/images/cards/card-${String(card.id).padStart(2, "0")}.png`}
+      <img src={cardImageUrl(card.id, edition)}
         alt={card.quote} width="635" height="889" loading={i === 0 || i === 1 || i === 5 ? "eager" : "lazy"}
         fetchpriority={i === 0 ? "high" : "auto"} draggable="false" />
     </a>)}
   </div>
   <div class="ed-fan-controls">
     <button type="button" data-step="-1" aria-label="Vorherige Karte" hidden>←</button>
-    <p data-status aria-live="polite" aria-atomic="true">01 / 06 <span>Philosophische Argumente</span></p>
+    <p data-status aria-live="polite" aria-atomic="true">01 / 06 <span>Philosophische Ausreden</span></p>
     <button type="button" data-step="1" aria-label="Nächste Karte" hidden>→</button>
   </div>
-  <a class="ed-text-link ed-fan-read" data-read href="/cards/1">Dieses Argument entdecken <span aria-hidden="true">↗</span></a>
+  <a class="ed-text-link ed-fan-read" data-read href="/cards/1">Diese Karte entdecken <span aria-hidden="true">↗</span></a>
 </dvq-card-fan>
 
 <script>

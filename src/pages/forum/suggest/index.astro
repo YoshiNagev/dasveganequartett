@@ -24,20 +24,20 @@ const { data: suggestedArguments, error } = await supabase
 if (error) console.error(error);
 ---
 
-<BaseLayout design="editorial" title="Vorgeschlagene Argumente" noindex={true}>
+<BaseLayout design="editorial" title="Vorgeschlagene Ausreden" noindex={true}>
   <div class="ef-forum">
   <ForumNav currentPath={Astro.url.pathname} />
   <section class="page-header">
     <p class="eyebrow">Forum · Community</p>
-    <h1>Vorgeschlagene Argumente</h1>
+    <h1>Vorgeschlagene Ausreden</h1>
     <p>
-      Hier sammeln Nutzerinnen und Nutzer seltene oder neue Argumente, die nicht zu den
+      Hier sammeln Nutzerinnen und Nutzer seltene oder neue Ausreden, die nicht zu den
       54 offiziellen Quartett-Karten gehören.
     </p>
 
     <div style="margin-top: 1.5rem;">
       <a class="create-thread-link" href="/forum/suggest/new">
-        Neues Argument vorschlagen
+        Neue Ausrede vorschlagen
       </a>
     </div>
   </section>
@@ -73,7 +73,7 @@ if (error) console.error(error);
         <div class="empty-state">
           <h3>Noch keine Vorschläge</h3>
           <p>
-            Bisher wurden keine zusätzlichen Argumente vorgeschlagen.
+            Bisher wurden keine zusätzlichen Ausreden vorgeschlagen.
             Starte den ersten Vorschlag.
           </p>
         </div>

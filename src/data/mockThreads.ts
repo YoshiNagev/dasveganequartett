@@ -2,7 +2,7 @@ export const mockThreads = [
   {
     id: "pflanzen-gefuehle-antworten",
     cardId: 1,
-    title: "Wie antwortet man am besten auf dieses Argument?",
+    title: "Wie antwortet man am besten auf diese Ausrede?",
     author: "MoralMango",
     replies: 12,
     createdAt: "Vor 2 Tagen",

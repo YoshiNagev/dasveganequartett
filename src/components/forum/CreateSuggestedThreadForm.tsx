@@ -75,7 +75,7 @@ export default function CreateSuggestedThreadForm({
     return (
       <div className="create-thread-form">
         <p className="form-message">
-          Melde dich an, um einen Thread zu diesem Argument zu starten.
+          Melde dich an, um einen Thread zu dieser Ausrede zu starten.
         </p>
 
         <a className="create-thread-link" href={`/account/login?returnTo=${encodeURIComponent(window.location.pathname)}`}>
@@ -94,7 +94,7 @@ export default function CreateSuggestedThreadForm({
           onChange={(event) => setTitle(event.target.value)}
           minLength={5}
           maxLength={160}
-          placeholder="z. B. Wie antwortet man auf dieses seltene Argument?"
+          placeholder="z. B. Wie antwortet man auf diese seltene Ausrede?"
           required
         />
       </label>

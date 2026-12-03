@@ -1,20 +1,22 @@
 ---
+import { readEdition, editionCookie, cardImageUrl } from "../../lib/cardEdition";
+const edition = readEdition(Astro.cookies.get(editionCookie)?.value);
 import { getSalesOffer } from "../../data/preorderConfig";
 const offer = getSalesOffer();
 const floatingCards = [
   {
-    src: "/images/cards/card-37.png",
-    alt: "Philosophische Argumente Karte",
+    src: cardImageUrl(37, edition),
+    alt: "Karte zu Gesundheit, Umwelt und Nachhaltigkeit",
     className: "card-one",
   },
   {
-    src: "/images/cards/card-16.png",
+    src: cardImageUrl(16, edition),
     alt: "Natur Kultur Religion Karte",
     className: "card-two",
   },
   {
-    src: "/images/cards/card-01.png",
-    alt: "Gesundheit Umwelt Nachhaltigkeit Karte",
+    src: cardImageUrl(1, edition),
+    alt: "Karte zu philosophischen Ausreden",
     className: "card-three",
   },
 ];
@@ -27,7 +29,7 @@ const floatingCards = [
     <h1>Das Vegane Quartett</h1>
 
     <p class="hero-subtitle">
-      54 Argumente gegen Veganismus, als Kartenspiel,
+      54 Ausreden gegen Veganismus, als Kartenspiel,
       Diskussionsstarter und interaktive Plattform.
     </p>
 
@@ -37,7 +39,7 @@ const floatingCards = [
       </a>
 
       <a href="/cards" class="btn btn-secondary btn-md">
-        Argumente ansehen
+        Karten ansehen
       </a>
     </div>
   </div>

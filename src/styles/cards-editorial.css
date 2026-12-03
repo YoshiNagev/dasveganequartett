@@ -98,3 +98,8 @@ html[data-design="editorial"] .ec-access .access-primary { color:var(--accent-te
 }
 @media(max-width:400px) { .ec-grid { grid-template-columns:1fr; }.ec-card-art { padding:25px; }.ec-card-art img { max-width:210px; }.ec-values { grid-template-columns:repeat(2,1fr); }.ec-next { grid-template-columns:1fr; }.ec-next a:last-child { text-align:left; } }
 @media(prefers-reduced-motion:reduce) { .ec-card-art img { transition:none; }.ec-card:hover .ec-card-art img { transform:none; } }
+
+.ec-edition { display: inline-flex; align-items: center; gap: .6rem; color: var(--text); font-weight: 600; }
+.ec-edition select { padding: .5rem; border: 1px solid var(--border); border-radius: 4px; background: var(--surface); color: inherit; font: inherit; }
+.ec-tools { flex-wrap: wrap; }
+.ec-detail-image figcaption { margin-top: .75rem; text-align: center; }

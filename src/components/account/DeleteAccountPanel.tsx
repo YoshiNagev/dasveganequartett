@@ -105,7 +105,7 @@ export default function DeleteAccountPanel() {
         </p>
 
         <p>
-          Deine bisherigen Threads, Kommentare und Argumentvorschläge bleiben
+          Deine bisherigen Threads, Kommentare und Kartenvorschläge bleiben
           erhalten, werden aber anschließend unter „Gelöschter Account“
           angezeigt. Deine Stimmen und persönlichen Benachrichtigungen werden
           gelöscht.

@@ -78,8 +78,8 @@ const displayThreads =
     const contextLabel = card
       ? `Karte #${String(card.id).padStart(2, "0")} · ${card.title}`
       : thread.suggested_argument_id
-        ? `Vorgeschlagenes Argument · ${
-            suggestedArgument?.title ?? "Unbekanntes Argument"
+        ? `Vorgeschlagene Ausrede · ${
+            suggestedArgument?.title ?? "Unbekannte Ausrede"
           }`
         : "Allgemeine Diskussion";
 

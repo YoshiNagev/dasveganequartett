@@ -39,7 +39,7 @@ export async function createSuggestedArgument({
   } = await supabase.auth.getUser();
 
   if (userError || !user) {
-    throw new Error("Du musst eingeloggt sein, um ein Argument vorzuschlagen.");
+    throw new Error("Du musst eingeloggt sein, um eine Ausrede vorzuschlagen.");
   }
 
   const { data, error } = await supabase
